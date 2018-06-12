@@ -7,15 +7,16 @@ Progress is tracked using the [Canarie 2B Project](https://github.com/orgs/Ouran
 - Choose story points from the sequence: 1, 2, 4, 8. If the story is bigger than 8, split it in individual smaller issues. 
 - An issue is complete only when it is in the Done column. This means it has been deployed and shown to work. 
 - Relative progress will be estimated as the fraction of points in the `Done` column plus half of the points in the `Deploy` column over the total number of points. 
+- I suggest we assume linear progress over the year, that is 11.5% each 6 weeks. 
 
 ***
 
 ## Story points
 
-|    Date    | Done  | Total | % complete | Expected |
-|------------|------:|------:| ----------:|---------:|
-| 2018-06-12 |     0 |   202 |          0 |       0% |
-| 2018-08-14 |       |       |            |      12% |
+|    Date    | Done  | Total | % Complete | % Expected |
+|------------|------:|------:| ----------:|-----------:|
+| 2018-06-12 |     0 |   202 |          0 |          0 |
+| 2018-08-14 |       |       |            |         11 |
 
 
 
