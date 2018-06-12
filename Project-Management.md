@@ -8,8 +8,13 @@ Progress is tracked using the [Canarie 2B Project](https://github.com/orgs/Ouran
 - An issue is complete only when it is in the Done column. This means it has been deployed and shown to work. 
 - Relative progress will be estimated as the fraction of points in the `Done` column plus half of the points in the `Deploy` column over the total number of points. 
 
+***
 
+## Story points
 
+|    Date    | Done  | Total | % complete |
+|------------|------:|------:| ----------:|
+| 2018-06-12 |     0 |   202 |          0 |
 
 
 
