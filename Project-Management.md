@@ -12,10 +12,10 @@ Progress is tracked using the [Canarie 2B Project](https://github.com/orgs/Ouran
 
 ## Story points
 
-|    Date    | Done  | Total | % complete |
-|------------|------:|------:| ----------:|
-| 2018-06-12 |     0 |   202 |          0 |
-| 2018-08-14 |       |       |            |
+|    Date    | Done  | Total | % complete | Expected |
+|------------|------:|------:| ----------:|---------:|
+| 2018-06-12 |     0 |   202 |          0 |       0% |
+| 2018-08-14 |       |       |            |      12% |
 
 
 
