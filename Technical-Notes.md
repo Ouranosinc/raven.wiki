@@ -14,11 +14,11 @@ GR4J with Cema Neige support is incorporated in every major Raven version, for e
 MOHYSE support was recently added to Raven and fully operational since Raven's SVN rev #142. It will be released in version 2.8.2. MOHYSE is fully emulated in Raven besides the support of negative AET/ soil moisture. This leads to minor differences between the MATLAB implementation received from Richard Arsenault and the Raven version.
 
 RAVEN then needs 5 setup files:
-1. [The main settings `MOHYSE.rvi`](https://github.com/Ouranosinc/raven/wiki/Technical-Notes/the-main-settings-mohyservi)
-2. The HRU setup file `MOHYSE.rvh`
-3. The parameter file `MOHYSE.rvp`
-4. The time series (input, observations etc.) file `MOHYSE.rvt`
-5. The initial condition file `MOHYSE.rvc`
+1. [The main settings `MOHYSE.rvi`](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#the-main-settings-mohyservi)
+2. [The HRU setup file `MOHYSE.rvh`](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#the-hru-setup-file-mohyservh)
+3. [The parameter file `MOHYSE.rvp`](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#the-properties-file-mohyservp)
+4. [The time series (input, observations etc.) file `MOHYSE.rvt`](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#the-time-series-input-observations-etc-file-mohyservt)
+5. [The initial condition file `MOHYSE.rvc`](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#the-initial-condition-file-mohyservc)
 
 ### The main settings `MOHYSE.rvi`
 
@@ -235,7 +235,7 @@ The streamflow observations have been converted to `MOHYSE_Qobs_daily.rvt` forma
 Missing values have been filled in with '-1.2345' (Raven standard for missing observations).
 
 ### The initial condition file `MOHYSE.rvc`
-
+```
 #########################################################################
 :FileType          rvc ASCII Raven 2.8
 :WrittenBy         Juliane Mai & James Craig
@@ -243,7 +243,7 @@ Missing values have been filled in with '-1.2345' (Raven standard for missing ob
 #------------------------------------------------------------------------
 #
 # there is nothing to set here
-
+```
 
 
 ## Raven example setup for HMETS
