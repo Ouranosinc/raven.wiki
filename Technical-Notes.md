@@ -18,6 +18,17 @@ You can run this setup the using:
    $ ./raven.exe Irondequoit -o output/
 ```
 
+The six parameters of the model go into the following place in the setup:
+
+Name           | Example<br>Value | File   | Block                  | Parameter
+:------------- | :--------------- | :----  | :--------------------- | :-------------------------------------
+GR4J_X1        | 0.696            | rvp    | :SoilProfiles          | thickness of first soil layer (SOIL_PROD)
+GR4J_X2        |   0.7            | rvp    | :SoilParameterList     | parameter GR4J_X2 
+GR4J_X3        |  19.7            | rvp    | :SoilParameterList     | parameter GR4J_X3 
+GR4J_X4        |  2.09            | rvp    | :LandUseParameterList  | parameter GR4J_X4
+CEMANEIGE_X1   | 123.3            | rvp    | :GlobalParameter       | :AvgAnnualSnow
+CEMANEIGE_X2   | 0.25             | rvp    | :GlobalParameter       | :AirSnowCoeff = 1.0 - CEMANEIGE_X2 = 1.0 - 0.25
+
 ## Raven example setup for MOHYSE
 
 MOHYSE support was recently added to Raven and fully operational since Raven's SVN rev #142. It will be released in version 2.8.2. MOHYSE is fully emulated in Raven besides the support of negative AET/ soil moisture. This leads to minor differences between the MATLAB implementation received from Richard Arsenault and the Raven version.
@@ -35,6 +46,21 @@ You can run this setup the using:
 ```
    $ ./raven.exe MOHYSE -o output/
 ```
+
+The six parameters of the model go into the following place in the setup:
+
+Name           | Example<br>Value | File   | Block                  | Parameter
+:------------- | :--------------- | :----  | :--------------------- | :-------------------------------------
+MOHYSE_PARA_1  | 1.5589           | rvp    | :GlobalParameter       |   MOHYSE_PET_COEFF
+MOHYSE_PARA_2  | 0.9991           | rvp    | :LandUseParameterList  |   AET_COEFF
+MOHYSE_PARA_3  | 2.1511           | rvp    | :LandUseParameterList  |   MELT_FACTOR
+MOHYSE_PARA_4  | -1.6101          | rvp    | :LandUseParameterList  |   DD_MELT_TEMP
+MOHYSE_PARA_5  | 0.5000           | rvp    | :SoilProfiles          |   thickness      (TOPSOIL) (must be in [m] not [mm])
+MOHYSE_PARA_6  | 0.1050           | rvp    | :SoilParameterList     |   PERC_COEFF     (TOPSOIL)
+MOHYSE_PARA_7  | 0.0533           | rvp    | :SoilParameterList     |   BASEFLOW_COEFF (TOPSOIL)
+MOHYSE_PARA_8  | 0.0132           | rvp    | :SoilParameterList     |   BASEFLOW_COEFF (GWSOIL)
+MOHYSE_PARA_9  | 1.0474           | rvh    | :SubBasinProperties    |   GAMMA_SHAPE
+MOHYSE_PARA_10 | 7.9628           | rvh    | :SubBasinProperties    |   TIME_CONC = MOHYSE_PARA_10 / 0.3 = 26.542666666
 
 ### The main settings `MOHYSE.rvi`
 
@@ -68,17 +94,6 @@ You can run this setup the using:
      :Percolation      PERC_LINEAR        SOIL[0]            SOIL[1]
      :Baseflow         BASE_LINEAR        SOIL[1]            SURFACE_WATER
 :EndHydrologicProcesses
-
-# :Alias MOHYSE_PARA_1      1.5589    # :GlobalParameter          MOHYSE_PET_COEFF
-# :Alias MOHYSE_PARA_2	    0.9991    # :LandUseParameterList --> AET_COEFF
-# :Alias MOHYSE_PARA_3	    2.1511    # :LandUseParameterList --> MELT_FACTOR
-# :Alias MOHYSE_PARA_4	   -1.6101    # :LandUseParameterList --> DD_MELT_TEMP
-# :Alias MOHYSE_PARA_5	    0.5000    # :SoilProfiles         --> thickness of TOPSOIL (must be in [m] not [mm])
-# :Alias MOHYSE_PARA_6	    0.1050    # :SoilParameterList    --> PERC_COEFF (TOPSOIL)
-# :Alias MOHYSE_PARA_7	    0.0533    # :SoilParameterList    --> BASEFLOW_COEFF (TOPSOIL)
-# :Alias MOHYSE_PARA_8	    0.0132    # :SoilParameterList    --> BASEFLOW_COEFF (GWSOIL)
-# :Alias MOHYSE_PARA_9	    1.0474    # :SubBasinProperties   --> GAMMA_SHAPE
-# :Alias MOHYSE_PARA_10	    7.9628    # :SubBasinProperties   --> TIME_CONC = MOHYSE_PARA_10 / 0.3 = 26.542666666
 
 #---------------------------------------------------------
 # Output Options
