@@ -1,1 +1,251 @@
 Use this space for technical discussions and references. 
+
+Table of Contents:
+1. Raven example setup for GR4J with Cema Neige
+2. Raven example setup for MOHYSE
+3. Raven example setup for HMETS
+
+## Raven example setup for GR4J with Cema Neige
+
+GR4J with Cema Neige support is incorporated in every major Raven version, for example, version 2.8 downloadable from [here](http://raven.uwaterloo.ca/Downloads.html).
+
+## Raven example setup for MOHYSE
+
+MOHYSE support was recently added to Raven and fully operational since Raven's SVN rev #142. It will be released in version 2.8.2. MOHYSE is fully emulated in Raven besides the support of negative AET/ soil moisture. This leads to minor differences between the MATLAB implementation received from Richard Arsenault and the Raven version.
+
+RAVEN then needs 5 setup files:
+1. [The main settings `MOHYSE.rvi`](https://github.com/Ouranosinc/raven/wiki/Technical-Notes/the-main-settings-mohyservi)
+2. The HRU setup file `MOHYSE.rvh`
+3. The parameter file `MOHYSE.rvp`
+4. The time series (input, observations etc.) file `MOHYSE.rvt`
+5. The initial condition file `MOHYSE.rvc`
+
+### The main settings `MOHYSE.rvi`
+
+```
+#########################################################################
+#:FileType rvi ASCII Raven 2.8
+#:WrittenBy         Juliane Mai & James Craig
+#:CreationDate      Sep 2018
+#------------------------------------------------------------------------
+#
+#:RunName              run5
+:StartDate             1958-08-01 00:00:00    # until 2003-09-30
+:Duration              16497		
+:TimeStep              1.0
+:Method                ORDERED_SERIES
+
+:SoilModel             SOIL_TWO_LAYER
+:PotentialMeltMethod   POTMELT_DEGREE_DAY
+:Routing               ROUTE_NONE 
+:CatchmentRoute        ROUTE_GAMMA_CONVOLUTION
+:Evaporation           PET_MOHYSE
+:DirectEvaporation     
+:RainSnowFraction      RAINSNOW_DATA
+ 
+:HydrologicProcesses
+     :SoilEvaporation  SOILEVAP_LINEAR    SOIL[0]            ATMOSPHERE
+     :SnowBalance      SNOBAL_SIMPLE_MELT SNOW PONDED_WATER
+     :Precipitation    RAVEN_DEFAULT      ATMOS_PRECIP       MULTIPLE
+     :Infiltration     INF_HBV            PONDED_WATER       SOIL[0]
+     :Baseflow         BASE_LINEAR        SOIL[0]            SURFACE_WATER
+     :Percolation      PERC_LINEAR        SOIL[0]            SOIL[1]
+     :Baseflow         BASE_LINEAR        SOIL[1]            SURFACE_WATER
+:EndHydrologicProcesses
+
+# :Alias MOHYSE_PARA_1      1.5589    # :GlobalParameter          MOHYSE_PET_COEFF
+# :Alias MOHYSE_PARA_2	    0.9991    # :LandUseParameterList --> AET_COEFF
+# :Alias MOHYSE_PARA_3	    2.1511    # :LandUseParameterList --> MELT_FACTOR
+# :Alias MOHYSE_PARA_4	   -1.6101    # :LandUseParameterList --> DD_MELT_TEMP
+# :Alias MOHYSE_PARA_5	    0.5000    # :SoilProfiles         --> thickness of TOPSOIL (must be in [m] not [mm])
+# :Alias MOHYSE_PARA_6	    0.1050    # :SoilParameterList    --> PERC_COEFF (TOPSOIL)
+# :Alias MOHYSE_PARA_7	    0.0533    # :SoilParameterList    --> BASEFLOW_COEFF (TOPSOIL)
+# :Alias MOHYSE_PARA_8	    0.0132    # :SoilParameterList    --> BASEFLOW_COEFF (GWSOIL)
+# :Alias MOHYSE_PARA_9	    1.0474    # :SubBasinProperties   --> GAMMA_SHAPE
+# :Alias MOHYSE_PARA_10	    7.9628    # :SubBasinProperties   --> TIME_CONC = MOHYSE_PARA_10 / 0.3 = 26.542666666
+
+#---------------------------------------------------------
+# Output Options
+#
+# manual testing settings
+:WriteForcingFunctions
+:EvaluationMetrics NASH_SUTCLIFFE RMSE
+```
+
+### The HRU setup file `MOHYSE.rvh`
+
+```
+#########################################################################                                                                                                               
+:FileType       rvh ASCII Raven 2.8                                                                            
+:WrittenBy      Juliane Mai & James Craig                                                                              
+:CreationDate   Sep  2018                   
+#------------------------------------------------------------------------                                                                                                               
+#                                                                                                               
+:SubBasins                                                                                                              
+        :Attributes     NAME    DOWNSTREAM_ID   PROFILE   REACH_LENGTH    GAUGED                                                          
+        :Units          none    none            none      km              none                                                                                                  
+        1,            mohyse,   -1,             NONE,     _AUTO,          1
+:EndSubBasins                                                                                                                           
+                                                                                                                
+:HRUs                                                                                                           
+        :Attributes     AREA    ELEVATION  LATITUDE    LONGITUDE  BASIN_ID  LAND_USE_CLASS  VEG_CLASS       SOIL_PROFILE  AQUIFER_PROFILE TERRAIN_CLASS   SLOPE   ASPECT  
+        :Units          km2     m          deg         deg        none      none            none            none          none            none            ratio   deg     
+                1       11100.0 999.9      49.7492523  [NONE]     1         forest          forest          DEFAULT_P     [NONE]          [NONE]          [NONE]  [NONE]
+:EndHRUs
+
+:SubBasinProperties
+   :Parameters,             TIME_CONC,   GAMMA_SHAPE,
+   :Units,                          d,          none
+   #          1, MOHYSE_PARA_10 / 0.3, MOHYSE_PARA_9
+              1,         26.542666666,        1.0474 
+:EndSubBasinProperties
+```
+
+### The properties file `MOHYSE.rvp`
+
+```
+#########################################################################                                                                                                               
+:FileType       rvp ASCII Raven 2.8                                                                            
+:WrittenBy      Juliane Mai & James Craig                                                                              
+:CreationDate   Sep  2018                   
+#------------------------------------------------------------------------                                                                                                               
+
+#-----------------------------------------------------------------
+# Soil Classes
+#-----------------------------------------------------------------
+:SoilClasses
+  :Attributes,
+  :Units,
+  TOPSOIL
+  GWSOIL 
+:EndSoilClasses
+
+#-----------------------------------------------------------------
+# Land Use Classes
+#-----------------------------------------------------------------
+:LandUseClasses, 
+  :Attributes,        IMPERM,    FOREST_COV, 
+  :Units,             frac,      frac, 
+  forest,             0.0,       1.0          
+:EndLandUseClasses
+
+#-----------------------------------------------------------------
+# Vegetation Classes
+#-----------------------------------------------------------------
+:VegetationClasses, 
+  :Attributes,        MAX_HT,       MAX_LAI,    MAX_LEAF_COND, 
+  :Units,             m,            none,       mm_per_s, 
+  forest,             0.0,          0.0,        0.0         
+:EndVegetationClasses
+
+#-----------------------------------------------------------------
+# Soil Profiles
+#-----------------------------------------------------------------
+:SoilProfiles
+         LAKE, 0
+         ROCK, 0
+       # DEFAULT_P,      2, TOPSOIL, MOHYSE_PARA_5, GWSOIL, 10.0
+         DEFAULT_P,      2, TOPSOIL,        0.5000, GWSOIL, 10.0
+:EndSoilProfiles
+
+#-----------------------------------------------------------------
+# Global Parameters
+#-----------------------------------------------------------------
+#:GlobalParameter      RAINSNOW_TEMP                    -2.0          
+# :GlobalParameter     MOHYSE_PET_COEFF        MOHYSE_PARA_1        
+:GlobalParameter       MOHYSE_PET_COEFF               1.5589 
+
+#-----------------------------------------------------------------
+# Soil Parameters
+#-----------------------------------------------------------------
+:SoilParameterList
+  :Parameters,        POROSITY,  PET_CORRECTION,        HBV_BETA,  BASEFLOW_COEFF,      PERC_COEFF, 
+       :Units,               -,               -,               -,               -,               -, # (units not generated by .rvp template)
+    # TOPSOIL,            1.0 ,             1.0,             1.0,   MOHYSE_PARA_7,   MOHYSE_PARA_6,
+    #  GWSOIL,            1.0 ,             1.0,             1.0,   MOHYSE_PARA_8,             0.0,
+      TOPSOIL,            1.0 ,             1.0,             1.0,          0.0533,          0.1050,
+       GWSOIL,            1.0 ,             1.0,             1.0,          0.0132,             0.0,
+:EndSoilParameterList
+
+#-----------------------------------------------------------------
+# Land Use Parameters
+#-----------------------------------------------------------------
+:LandUseParameterList
+  :Parameters,     MELT_FACTOR,       AET_COEFF, FOREST_SPARSENESS,  DD_MELT_TEMP,
+       :Units,               -,               -,                 -,          degC,
+  # [DEFAULT],   MOHYSE_PARA_3,   MOHYSE_PARA_2,               0.0, MOHYSE_PARA_4,
+    [DEFAULT],          2.1511,          0.9991,               0.0,       -1.6101,  
+:EndLandUseParameterList
+
+#-----------------------------------------------------------------
+# Vegetation Parameters
+#-----------------------------------------------------------------
+:VegetationParameterList
+  :Parameters,    SAI_HT_RATIO,  RAIN_ICEPT_PCT,  SNOW_ICEPT_PCT, 
+       :Units,               -,               -,               -, 
+    [DEFAULT],             0.0,             0.0,             0.0,   
+:EndVegetationParameterList
+```
+
+### The time series (input, observations etc.) file `MOHYSE.rvt`
+
+```
+#########################################################################                                                                                                               
+:FileType       rvt ASCII Raven 2.8                                                                            
+:WrittenBy      Juliane Mai & James Craig                                                                              
+:CreationDate   Sep  2018                   
+#------------------------------------------------------------------------ 
+# Meteorological forcings provided by Richard Arsenault
+:Gauge Gauge1
+  :Latitude   49.749252343189760
+  :Longitude -78.095032             # actually not known
+  :RedirectToFile data_obs/MOHYSE_meteo_daily.rvt
+:EndGauge
+
+:RedirectToFile data_obs/MOHYSE_Qobs_daily.rvt
+```
+
+The example basin received from Richard included meteorological forcings that were converted into Raven *.rvt text format. The filename is ```MOHYSE_meteo_daily.rvt```:
+```
+:MultiData
+1958-08-01  0:00:00   1  16497
+:Parameters      RAINFALL   SNOWFALL   TEMP_DAILY_AVE
+:Units           mm/d       mm/d       C             
+                 3.038719   0.000000   13.023941
+                 4.949310   0.000000   13.113029
+                 13.447537  0.000000   14.577241
+                 ...
+                 0.000000   0.000000   6.450886
+                 0.000000   0.000000   6.011724
+:EndMultiData
+```
+
+The streamflow observations have been converted to `MOHYSE_Qobs_daily.rvt` format:
+```
+:ObservationData	HYDROGRAPH	1	m3/s
+1958-08-01  0:00:00   1  16497
+                 -1.2345 
+                 206 
+                 206 
+                 ...
+                 259 
+                 250 
+:EndObservationData
+```
+Missing values have been filled in with '-1.2345' (Raven standard for missing observations).
+
+### The initial condition file `MOHYSE.rvc`
+
+#########################################################################
+:FileType          rvc ASCII Raven 2.8
+:WrittenBy         Juliane Mai & James Craig
+:CreationDate      Sep 2018
+#------------------------------------------------------------------------
+#
+# there is nothing to set here
+
+
+
+## Raven example setup for HMETS
+
+HMETS support will be added to Raven. It is not working yet but is supposed to be released in version 2.8.2. 
