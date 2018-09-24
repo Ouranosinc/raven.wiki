@@ -20,6 +20,10 @@ RAVEN then needs 5 setup files:
 4. [The time series (input, observations etc.) file `MOHYSE.rvt`](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#the-time-series-input-observations-etc-file-mohyservt)
 5. [The initial condition file `MOHYSE.rvc`](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#the-initial-condition-file-mohyservc)
 
+<a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-mohyse-setup.zip" download="raven-mohyse-setup.zip">Download the full RAVEN setup.</a>
+
+Download the original MATLAB version including the data and parameters.
+
 ### The main settings `MOHYSE.rvi`
 
 ```
