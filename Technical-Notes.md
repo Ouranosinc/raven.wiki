@@ -1,9 +1,9 @@
 Use this space for technical discussions and references. 
 
 Table of Contents:
-1. Raven example setup for GR4J with Cema Neige
-2. Raven example setup for MOHYSE
-3. Raven example setup for HMETS
+1. [Raven example setup for GR4J with Cema Neige](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#raven-example-setup-for-gr4j-with-cema-neige)
+2. [Raven example setup for MOHYSE](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#raven-example-setup-for-mohyse)
+3. [Raven example setup for HMETS](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#raven-example-setup-for-hmets)
 
 ## Raven example setup for GR4J with Cema Neige
 
