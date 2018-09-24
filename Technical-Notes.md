@@ -9,9 +9,7 @@ Table of Contents:
 
 GR4J with Cema Neige support is incorporated in every major Raven version, for example, version 2.8 downloadable from [here](http://raven.uwaterloo.ca/Downloads.html).
 
-The example setup is the Irondequoit basin from the Raven tutorials that can be found [here](http://raven.uwaterloo.ca/Downloads.html) for download.
-
-<a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-cemaneige-setup.zip" download="raven-gr4j-cemaneige-setup.zip">Download</a> the full RAVEN setup for GR4J with CemaNeige.
+The example setup is the Irondequoit basin from the Raven tutorials that can be found [here](http://raven.uwaterloo.ca/Downloads.html) for download. Julie has adjusted them slightly and added a few comments such that one can better identify where the six parameters of GR4J and CemaNeige go. Please <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-cemaneige-setup.zip" download="raven-gr4j-cemaneige-setup.zip">download</a> this RAVEN setup for GR4J with CemaNeige for the Irondequoit watershed.
 
 You can run this setup the using:
 ```
