@@ -31,7 +31,21 @@ CEMANEIGE_X2   | 0.25             | rvp    | :GlobalParameter       | :AirSnowCo
 
 MOHYSE support was recently added to Raven and fully operational since Raven's SVN rev #142. It will be released in version 2.8.2. MOHYSE is fully emulated in Raven besides the support of negative AET/ soil moisture. This leads to minor differences between the MATLAB implementation received from Richard Arsenault and the Raven version.
 
-RAVEN then needs 5 setup files:
+<figure>
+    <p align="center">
+    <img src="https://github.com/Ouranosinc/raven/wiki/figures/MOHYSE_comparison.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 1</b>: Comparison of Matlab and Raven implementation of MOHYSE. (a) Model outputs over the time period forcings are given. (b) The differences in the model outputs. (c) The model outputs of both implementations over a shorter period of time (lines) and the observed discharge for this period (dots).<br>
+    </figcaption>
+    </font>
+</figure>
+
+
+***
+
+
+RAVEN needs 5 setup files:
 1. [The main settings `MOHYSE.rvi`](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#the-main-settings-mohyservi)
 2. [The HRU setup file `MOHYSE.rvh`](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#the-hru-setup-file-mohyservh)
 3. [The parameter file `MOHYSE.rvp`](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#the-properties-file-mohyservp)
