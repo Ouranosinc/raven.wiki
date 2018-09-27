@@ -5,6 +5,7 @@ Table of Contents:
 2. [Example setups for GR4J with Cema Neige](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-gr4j-with-cema-neige)
 3. [Example setups for MOHYSE](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse)
 4. [Example setups for HMETS](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)
+5. [Switch RAVEN I/O to NetCDF]
 
 ## Overview of template setups for RAVEN and OSTRICH
 
@@ -139,3 +140,5 @@ HMETS_PARA_18  |    0.0243        |        |                        |
 HMETS_PARA_19  |    0.0069        |        |                        | 
 HMETS_PARA_20  |  310.7211        |        |                        | 
 HMETS_PARA_21  |  916.1947        |        |                        | 
+
+## Switch RAVEN I/O to NetCDF
