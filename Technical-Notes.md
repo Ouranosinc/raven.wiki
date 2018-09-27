@@ -27,7 +27,7 @@ You can run this setup the using:
    $ ./Raven_v28_MacOS.exe raven-gr4j-salmon -o output/
 ```
 
-The example **OSTRICH** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-salmon.zip" download="raven-gr4j-salmon.zip">here</a>. It has a fixed random number seed, uses DDS with a budget of 50 function evaluations. The final best parameter set yields an NSE of 0.595.
+The example **OSTRICH** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-gr4j-salmon.zip" download="ostrich-gr4j-salmon.zip">here</a>. It has a fixed random number seed, uses DDS with a budget of 50 function evaluations. The final best parameter set yields an NSE of 0.595.
 
 You can run this setup the using:
 ```
