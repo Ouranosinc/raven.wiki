@@ -9,9 +9,9 @@ Table of Contents:
 ## Overview of template setups for RAVEN and OSTRICH
 
 Program        | Model            | Catchment    | Performance<br>NSE | Description | Setup<br>(.zip)
-:------------- | :--------------- | :----------  | :----------------- | :---------- | :--------------
+:------------- | :--------------- | :----------  | -----------------: | :---------- | :--------------
 MATLAB         | GR4J+CemaNeige   | Salmon River | n/a                | n/a         | n/a
-RAVEN          | GR4J+CemaNeige   | Salmon River | -0.7461            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-gr4j-with-cema-neige) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-salmon.zip" download="raven-gr4j-salmon.zip">Download</a>
+RAVEN          | GR4J+CemaNeige   | Salmon River | -0.74610           | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-gr4j-with-cema-neige) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-salmon.zip" download="raven-gr4j-salmon.zip">Download</a>
 OSTRICH        | GR4J+CemaNeige   | Salmon River | 0.5953             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-gr4j-with-cema-neige) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-gr4j-salmon.zip" download="ostrich-gr4j-salmon.zip">Download</a>
 MATLAB         | MOHYSE           | Salmon River | 0.3980             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-mohyse-salmon.zip" download="matlab-mohyse-salmon.zip">Download</a>
 RAVEN          | MOHYSE           | Salmon River | 0.3887             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-mohyse-salmon.zip" download="raven-mohyse-salmon.zip">Download</a>
@@ -29,13 +29,13 @@ The example setup used throughout all templates is the Salmon River near Prince 
 The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-salmon.zip" download="raven-gr4j-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of -0.746. The six parameters of the GR4J and CemaNeige model are incorporated in the RAVEN model at the following places:
 
 Name           | Example<br>Value | File   | Block                  | Parameter
-:------------- | :--------------- | :----  | :--------------------- | :-------------------------------------
-GR4J_X1        | 0.696            | rvp    | :SoilProfiles          | thickness of first soil layer (SOIL_PROD)
-GR4J_X2        |   0.7            | rvp    | :SoilParameterList     | parameter GR4J_X2 
-GR4J_X3        |  19.7            | rvp    | :SoilParameterList     | parameter GR4J_X3 
-GR4J_X4        |  2.09            | rvp    | :LandUseParameterList  | parameter GR4J_X4
-CEMANEIGE_X1   | 123.3            | rvp    | :GlobalParameter       | :AvgAnnualSnow
-CEMANEIGE_X2   | 0.25             | rvp    | :GlobalParameter       | :AirSnowCoeff = 1.0 - CEMANEIGE_X2 = 1.0 - 0.25
+:------------- | ---------------: | :----  | :--------------------- | :-------------------------------------
+GR4J_X1        |   0.696          | rvp    | :SoilProfiles          | thickness of first soil layer (SOIL_PROD)
+GR4J_X2        |   0.700          | rvp    | :SoilParameterList     | parameter GR4J_X2 
+GR4J_X3        |  19.700          | rvp    | :SoilParameterList     | parameter GR4J_X3 
+GR4J_X4        |   2.090          | rvp    | :LandUseParameterList  | parameter GR4J_X4
+CEMANEIGE_X1   | 123.300          | rvp    | :GlobalParameter       | :AvgAnnualSnow
+CEMANEIGE_X2   |   0.250          | rvp    | :GlobalParameter       | :AirSnowCoeff = 1.0 - CEMANEIGE_X2 = 1.0 - 0.25
 
 You can run this setup the using:
 ```
@@ -78,7 +78,7 @@ The example setup used throughout all templates is the Salmon River near Prince 
 The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-mohyse-salmon.zip" download="raven-mohyse-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of 0.3887 (compared to 0.3980 from MATLAB). The ten parameters of the MOHYSE model are incorporated in the RAVEN model at the following places:
 
 Name           | Example<br>Value | File   | Block                  | Parameter
-:------------- | :--------------- | :----  | :--------------------- | :-------------------------------------
+:------------- | ---------------: | :----  | :--------------------- | :-------------------------------------
 MOHYSE_PARA_1  | 1.0000           | rvp    | :GlobalParameter       |   MOHYSE_PET_COEFF
 MOHYSE_PARA_2  | 0.0468           | rvp    | :LandUseParameterList  |   AET_COEFF
 MOHYSE_PARA_3  | 4.2952           | rvp    | :LandUseParameterList  |   MELT_FACTOR
@@ -117,7 +117,7 @@ The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouran
 The 21 parameters of the HMETS model are incorporated in the RAVEN model at the following places:
 
 Name           | Example<br>Value | File   | Block                  | Parameter
-:------------- | :--------------- | :----  | :--------------------- | :-------------------------------------
+:------------- | ---------------: | :----  | :--------------------- | :-------------------------------------
 HMETS_PARA_1   |    9.5019        |        |                        | 
 HMETS_PARA_2   |    0.2774        |        |                        | 
 HMETS_PARA_3   |    6.3942        |        |                        | 
