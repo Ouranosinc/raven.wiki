@@ -64,16 +64,16 @@ The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki
 
 Name           | Example<br>Value | File   | Block                  | Parameter
 :------------- | :--------------- | :----  | :--------------------- | :-------------------------------------
-MOHYSE_PARA_1  | 1.5589           | rvp    | :GlobalParameter       |   MOHYSE_PET_COEFF
-MOHYSE_PARA_2  | 0.9991           | rvp    | :LandUseParameterList  |   AET_COEFF
-MOHYSE_PARA_3  | 2.1511           | rvp    | :LandUseParameterList  |   MELT_FACTOR
-MOHYSE_PARA_4  | -1.6101          | rvp    | :LandUseParameterList  |   DD_MELT_TEMP
-MOHYSE_PARA_5  | 0.5000           | rvp    | :SoilProfiles          |   thickness      (TOPSOIL) (must be in [m] not [mm])
-MOHYSE_PARA_6  | 0.1050           | rvp    | :SoilParameterList     |   PERC_COEFF     (TOPSOIL)
-MOHYSE_PARA_7  | 0.0533           | rvp    | :SoilParameterList     |   BASEFLOW_COEFF (TOPSOIL)
-MOHYSE_PARA_8  | 0.0132           | rvp    | :SoilParameterList     |   BASEFLOW_COEFF (GWSOIL)
-MOHYSE_PARA_9  | 1.0474           | rvh    | :SubBasinProperties    |   GAMMA_SHAPE
-MOHYSE_PARA_10 | 7.9628           | rvh    | :SubBasinProperties    |   TIME_CONC = MOHYSE_PARA_10 / 0.3 = 26.542666666
+MOHYSE_PARA_1  | 1.0000           | rvp    | :GlobalParameter       |   MOHYSE_PET_COEFF
+MOHYSE_PARA_2  | 0.0468           | rvp    | :LandUseParameterList  |   AET_COEFF
+MOHYSE_PARA_3  | 4.2952           | rvp    | :LandUseParameterList  |   MELT_FACTOR
+MOHYSE_PARA_4  | 2.6580           | rvp    | :LandUseParameterList  |   DD_MELT_TEMP
+MOHYSE_PARA_5  | 0.4038           | rvp    | :SoilProfiles          |   thickness      (TOPSOIL) (must be in [m] not [mm])
+MOHYSE_PARA_6  | 0.0621           | rvp    | :SoilParameterList     |   PERC_COEFF     (TOPSOIL)
+MOHYSE_PARA_7  | 0.0273           | rvp    | :SoilParameterList     |   BASEFLOW_COEFF (TOPSOIL)
+MOHYSE_PARA_8  | 0.0453           | rvp    | :SoilParameterList     |   BASEFLOW_COEFF (GWSOIL)
+MOHYSE_PARA_9  | 0.9039           | rvh    | :SubBasinProperties    |   GAMMA_SHAPE
+MOHYSE_PARA_10 | 5.6167           | rvh    | :SubBasinProperties    |   TIME_CONC = MOHYSE_PARA_10 / 0.3 = 18.7223333
 
 You can run this setup the using:
 ```
