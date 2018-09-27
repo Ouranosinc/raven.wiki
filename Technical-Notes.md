@@ -40,7 +40,7 @@ Please be aware that you might need to replace the OSTRICH and RAVEN executables
 
 MOHYSE support was recently added to Raven and fully operational since Raven's SVN rev #142. It will be released in version 2.8.2. MOHYSE is fully emulated in Raven besides the support of negative AET/ soil moisture. This leads to minor differences between the MATLAB implementation received from Richard Arsenault and the Raven version.
 
-The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-mohyse-salmon.zip" download="matlab-mohyse-salmon.zip">here</a>. You can run it in MATLAB using:
+The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-mohyse-salmon.zip" download="matlab-mohyse-salmon.zip">here</a>. It yields an NSE of 0.3980. You can run it in MATLAB using:
 ```
    $ run_MOHYSE
 ```
@@ -60,7 +60,7 @@ The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouran
 
 The example setup used throughout all templates is the Salmon River near Prince George (gauge #08KC001). The data have been shared by Richard Arsenault. 
 
-The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-mohyse-salmon.zip" download="raven-mohyse-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of 0.0833. The ten parameters of the MOHYSE model are incorporated in the RAVEN model at the following places:
+The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-mohyse-salmon.zip" download="raven-mohyse-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of 0.3887 (compared to 0.3980 from MATLAB). The ten parameters of the MOHYSE model are incorporated in the RAVEN model at the following places:
 
 Name           | Example<br>Value | File   | Block                  | Parameter
 :------------- | :--------------- | :----  | :--------------------- | :-------------------------------------
@@ -80,7 +80,7 @@ You can run this setup the using:
    $ ./Raven_v28_MacOS.exe raven-mohyse-salmon -o output/
 ```
 
-The example **OSTRICH** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-mohyse-salmon.zip" download="ostrich-mohyse-salmon.zip">here</a>. It has a fixed random number seed, uses DDS with a budget of 50 function evaluations. The final best parameter set yields an NSE of 0.672.
+The example **OSTRICH** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-mohyse-salmon.zip" download="ostrich-mohyse-salmon.zip">here</a>. It has a fixed random number seed, uses DDS with a budget of 50 function evaluations. The final best parameter set yields an NSE of 0.6718.
 
 You can run this setup the using:
 ```
@@ -94,7 +94,7 @@ Please be aware that you might need to replace the OSTRICH and RAVEN executables
 
 HMETS support will be added to Raven. It is not working yet but is supposed to be released in version 2.8.2. 
 
-The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-hmets-salmon.zip" download="matlab-hmets-salmon.zip">here</a>. You can run it in MATLAB using:
+The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-hmets-salmon.zip" download="matlab-hmets-salmon.zip">here</a>. It yields an NSE of 0.7109. You can run it in MATLAB using:
 ```
    $ run_HMETS
 ```
