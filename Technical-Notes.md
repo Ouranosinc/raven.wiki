@@ -98,3 +98,29 @@ The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouran
 ```
    $ run_HMETS
 ```
+
+The 21 parameters of the HMETS model are incorporated in the RAVEN model at the following places:
+
+Name           | Example<br>Value | File   | Block                  | Parameter
+:------------- | :--------------- | :----  | :--------------------- | :-------------------------------------
+HMETS_PARA_1   |    9.5019        |        |                        | 
+HMETS_PARA_2   |    0.2774        |        |                        | 
+HMETS_PARA_3   |    6.3942        |        |                        | 
+HMETS_PARA_4   |    0.6884        |        |                        | 
+HMETS_PARA_5   |    1.2875        |        |                        | 
+HMETS_PARA_6   |    5.4134        |        |                        | 
+HMETS_PARA_7   |    2.3641        |        |                        | 
+HMETS_PARA_8   |    0.0973        |        |                        | 
+HMETS_PARA_9   |    0.0464        |        |                        | 
+HMETS_PARA_10  |    0.1998        |        |                        | 
+HMETS_PARA_11  |    0.0222        |        |                        | 
+HMETS_PARA_12  |   -1.0919        |        |                        | 
+HMETS_PARA_13  |    2.6851        |        |                        | 
+HMETS_PARA_14  |    0.3740        |        |                        | 
+HMETS_PARA_15  |    1.0000        |        |                        | 
+HMETS_PARA_16  |    0.4739        |        |                        | 
+HMETS_PARA_17  |    0.0114        |        |                        | 
+HMETS_PARA_18  |    0.0243        |        |                        | 
+HMETS_PARA_19  |    0.0069        |        |                        | 
+HMETS_PARA_20  |  310.7211        |        |                        | 
+HMETS_PARA_21  |  916.1947        |        |                        | 
