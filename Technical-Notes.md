@@ -146,10 +146,10 @@ HMETS_PARA_21  |  916.1947        |        |                        |
 All the above sample setups read inputs and write outputs as ASCII files. It is fairly easy to switch that to NetCDF. Julie has converted the inputs for the Salmon River catchment into NetCDF (download). 
 
 Things to do:
-1. _This will write all your outputs as NetCDF now._<br>
+1. _This will enable the writing of outputs to NetCDF._<br>
    Add the following line to the bottom of the *.rvi files:<br>
    `:WriteNetcdfFormat  yes`
-2. _This will read variables from a NetCDF now._<br>
+2. _This will enable the reading of time series of forcing variables from NetCDF._<br>
    Remove the following line from the *.rvt file:<br>
    ```
    :Gauge
@@ -161,14 +161,21 @@ Things to do:
    ```
    and substitute it with the following:<br>
    ```
-   :Gauge precipitation gauge 1
+   :Gauge meteo station 1
       :Latitude    54.4848
       :Longitude -123.3659
       :Elevation  843.0
-      :Data PRECIP mm/d
+      :Data RAINFALL mm/d
          :ReadFromNetCDF
             :FileNameNC     data_obs/Salmon-River-Near-Prince-George_meteo_daily.nc
-            :VarNameNC      pre
+            :VarNameNC      rain
+            :DimNamesNC     ntime
+         :EndReadFromNetCDF
+      :EndData
+      :Data SNOWFALL mm/d
+         :ReadFromNetCDF
+            :FileNameNC     data_obs/Salmon-River-Near-Prince-George_meteo_daily.nc
+            :VarNameNC      snow
             :DimNamesNC     ntime
          :EndReadFromNetCDF
       :EndData
@@ -179,12 +186,37 @@ Things to do:
             :DimNamesNC     ntime
          :EndReadFromNetCDF
       :EndData
-      :Data TEMP_MIN deg_C
+      :Data TEMP_MAX deg_C
          :ReadFromNetCDF
             :FileNameNC     data_obs/Salmon-River-Near-Prince-George_meteo_daily.nc
             :VarNameNC      temp_max
             :DimNamesNC     ntime
          :EndReadFromNetCDF
       :EndData
+      :Data PET deg_C
+         :ReadFromNetCDF
+            :FileNameNC     data_obs/Salmon-River-Near-Prince-George_meteo_daily.nc
+            :VarNameNC      pet
+            :DimNamesNC     ntime
+         :EndReadFromNetCDF
+      :EndData
    :EndGauge
    ```
+   If your forcings are gridded you should use `:GriddedForcings` rather than `:ReadFromNetCDF`. See the RAVEN documentation section "A.4.5 NetCDF Gridded Input Data".
+3. _This will enable the reading of observation time series from NetCDF._<br>
+   Remove the following line from the *.rvt file:<br>
+   ```
+   :RedirectToFile data_obs/Salmon-River-Near-Prince-George_Qobs_daily.rvt
+   ```
+   Replace it with the following:
+   ```
+   :ObservationData HYDROGRAPH 1 m3/s
+       1954-01-01  0:00:00   1  20819
+       :ReadFromNetCDF
+            :FileNameNC     data_obs/Salmon-River-Near-Prince-George_Qobs_daily.nc
+            :VarNameNC      jobs
+            :DimNamesNC     ntime
+       :EndReadFromNetCDF
+   :EndObservationData
+   ```
+   If there are multiple stations in this NetCDF file you need to specify `:StationIdx` sepifing the station you want to read.
