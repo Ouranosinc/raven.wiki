@@ -8,6 +8,17 @@ Table of Contents:
 
 ## Overview of template setups for RAVEN and OSTRICH
 
+Program        | Model            | Catchment    | Performance<br>NSE | Description | Setup<br>(.zip)
+:------------- | :--------------- | :----------  | :----------------- | :---------- | :--------------
+MATLAB         | GR4J+CemaNeige   | Salmon River | n/a                | n/a         | n/a
+RAVEN          | GR4J+CemaNeige   | Salmon River | -0.7461            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-gr4j-with-cema-neige) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-salmon.zip" download="raven-gr4j-salmon.zip">Download</a>
+OSTRICH        | GR4J+CemaNeige   | Salmon River | 0.5953             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-gr4j-with-cema-neige) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-gr4j-salmon.zip" download="ostrich-gr4j-salmon.zip">Download</a>
+MATLAB         | MOHYSE           | Salmon River | 0.3980             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-mohyse-salmon.zip" download="matlab-mohyse-salmon.zip">Download</a>
+RAVEN          | MOHYSE           | Salmon River | 0.3887             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-mohyse-salmon.zip" download="raven-mohyse-salmon.zip">Download</a>
+OSTRICH        | MOHYSE           | Salmon River | 0.6718             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-mohyse-salmon.zip" download="ostrich-mohyse-salmon.zip">Download</a>
+MATLAB         | HMETS            | Salmon River | 0.7109             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-hmets-salmon.zip" download="matlab-hmets-salmon.zip">Download</a>
+RAVEN          | HMETS            | Salmon River | Pending            | Pending     | Pending
+OSTRICH        | HMETS            | Salmon River | Pending            | Pending     | Pending 
 
 ## Example setups for GR4J with Cema Neige
 
