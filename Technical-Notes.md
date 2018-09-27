@@ -1,9 +1,13 @@
 Use this space for technical discussions and references. 
 
 Table of Contents:
-1. [Example setups for GR4J with Cema Neige](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-gr4j-with-cema-neige)
-2. [Example setups for MOHYSE](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse)
-3. [Example setups for HMETS](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)
+1. [Overview of template setups for RAVEN and OSTRICH](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#overview-of-template-setups-for-raven-and-ostrich) 
+2. [Example setups for GR4J with Cema Neige](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-gr4j-with-cema-neige)
+3. [Example setups for MOHYSE](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse)
+4. [Example setups for HMETS](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)
+
+## Overview of template setups for RAVEN and OSTRICH
+
 
 ## Example setups for GR4J with Cema Neige
 
