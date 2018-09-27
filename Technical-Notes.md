@@ -93,3 +93,8 @@ Please be aware that you might need to replace the OSTRICH and RAVEN executables
 ## Raven example setup for HMETS
 
 HMETS support will be added to Raven. It is not working yet but is supposed to be released in version 2.8.2. 
+
+The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-hmets-salmon.zip" download="matlab-hmets-salmon.zip">here</a>. You can run it in MATLAB using:
+```
+   $ run_HMETS
+```
