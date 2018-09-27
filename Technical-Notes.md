@@ -5,7 +5,7 @@ Table of Contents:
 2. [Example setups for GR4J with Cema Neige](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-gr4j-with-cema-neige)
 3. [Example setups for MOHYSE](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse)
 4. [Example setups for HMETS](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)
-5. [Switch RAVEN I/O to NetCDF]
+5. [Switch RAVEN I/O to NetCDF](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#switch-raven-io-to-netcdf)
 
 ## Overview of template setups for RAVEN and OSTRICH
 
@@ -142,3 +142,49 @@ HMETS_PARA_20  |  310.7211        |        |                        |
 HMETS_PARA_21  |  916.1947        |        |                        | 
 
 ## Switch RAVEN I/O to NetCDF
+
+All the above sample setups read inputs and write outputs as ASCII files. It is fairly easy to switch that to NetCDF. Julie has converted the inputs for the Salmon River catchment into NetCDF (download). 
+
+Things to do:
+1. _This will write all your outputs as NetCDF now._<br>
+   Add the following line to the bottom of the *.rvi files:<br>
+   `:WriteNetcdfFormat  yes`
+2. _This will read variables from a NetCDF now._<br>
+   Remove the following line from the *.rvt file:<br>
+   ```
+   :Gauge
+      :Latitude    54.4848
+      :Longitude -123.3659
+      :Elevation  843.0
+      :RedirectToFile data_obs/Salmon-River-Near-Prince-George_meteo_daily.rvt
+   :EndGauge
+   ```
+   and substitute it with the following:<br>
+   ```
+   :Gauge precipitation gauge 1
+      :Latitude    54.4848
+      :Longitude -123.3659
+      :Elevation  843.0
+      :Data PRECIP mm/d
+         :ReadFromNetCDF
+            :FileNameNC     data_obs/Salmon-River-Near-Prince-George_meteo_daily.nc
+            :VarNameNC      pre
+            :DimNamesNC     ntime
+         :EndReadFromNetCDF
+      :EndData
+      :Data TEMP_MIN deg_C
+         :ReadFromNetCDF
+            :FileNameNC     data_obs/Salmon-River-Near-Prince-George_meteo_daily.nc
+            :VarNameNC      temp_min
+            :DimNamesNC     ntime
+         :EndReadFromNetCDF
+      :EndData
+      :Data TEMP_MIN deg_C
+         :ReadFromNetCDF
+            :FileNameNC     data_obs/Salmon-River-Near-Prince-George_meteo_daily.nc
+            :VarNameNC      temp_max
+            :DimNamesNC     ntime
+         :EndReadFromNetCDF
+      :EndData
+   :EndGauge
+   ```
