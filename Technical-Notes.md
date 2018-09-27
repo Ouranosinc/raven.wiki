@@ -1,22 +1,17 @@
 Use this space for technical discussions and references. 
 
 Table of Contents:
-1. [Raven example setup for GR4J with Cema Neige](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#raven-example-setup-for-gr4j-with-cema-neige)
-2. [Raven example setup for MOHYSE](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#raven-example-setup-for-mohyse)
-3. [Raven example setup for HMETS](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#raven-example-setup-for-hmets)
+1. [Example setups for GR4J with Cema Neige](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-gr4j-with-cema-neige)
+2. [Example setups for MOHYSE](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse)
+3. [Example setups for HMETS](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)
 
-## Raven example setup for GR4J with Cema Neige
+## Example setups for GR4J with Cema Neige
 
 GR4J with Cema Neige support is incorporated in every major Raven version, for example, version 2.8 downloadable from [here](http://raven.uwaterloo.ca/Downloads.html).
 
-The example setup is the Irondequoit basin from the Raven tutorials that can generally be found on the [Raven webpage](http://raven.uwaterloo.ca/Downloads.html) for download. Julie has adjusted them slightly and added a few comments such that one can better identify where the six parameters of GR4J and CemaNeige go. Please <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-cemaneige-setup.zip" download="raven-gr4j-cemaneige-setup.zip">download</a> this RAVEN setup for GR4J with CemaNeige for the Irondequoit watershed.
+The example setup used throughout all templates is the Salmon River near Prince George (gauge #08KC001). The data have been shared by Richard Arsenault. 
 
-You can run this setup the using:
-```
-   $ ./raven.exe Irondequoit -o output/
-```
-
-The six parameters of the model go into the following place in the setup:
+The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-salmon.zip" download="raven-gr4j-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of -0.746. The six parameters of the GR4J and CemaNeige model are incorporated in the RAVEN model at the following places:
 
 Name           | Example<br>Value | File   | Block                  | Parameter
 :------------- | :--------------- | :----  | :--------------------- | :-------------------------------------
@@ -26,6 +21,20 @@ GR4J_X3        |  19.7            | rvp    | :SoilParameterList     | parameter 
 GR4J_X4        |  2.09            | rvp    | :LandUseParameterList  | parameter GR4J_X4
 CEMANEIGE_X1   | 123.3            | rvp    | :GlobalParameter       | :AvgAnnualSnow
 CEMANEIGE_X2   | 0.25             | rvp    | :GlobalParameter       | :AirSnowCoeff = 1.0 - CEMANEIGE_X2 = 1.0 - 0.25
+
+You can run this setup the using:
+```
+   $ ./Raven_v28_MacOS.exe raven-gr4j-salmon -o output/
+```
+
+The example **OSTRICH** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-salmon.zip" download="raven-gr4j-salmon.zip">here</a>. It has a fixed random number seed, uses DDS with a budget of 50 function evaluations. The final best parameter set yields an NSE of 0.595.
+
+You can run this setup the using:
+```
+   $ ./Ostrich_v20171219_GCC_MacOS.exe
+```
+
+Please be aware that you might need to replace the OSTRICH and RAVEN executables in the example setups with executables compiled on your system. It comes only with MacOS executables. :)
 
 ## Raven example setup for MOHYSE
 
