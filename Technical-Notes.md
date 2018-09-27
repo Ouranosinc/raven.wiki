@@ -148,9 +148,11 @@ All the above sample setups read inputs and write outputs as ASCII files. It is 
 Things to do:
 1. _This will enable the writing of outputs to NetCDF._<br>
    Add the following line to the bottom of the *.rvi files:<br>
-   `:WriteNetcdfFormat  yes`
+   ```
+   :WriteNetcdfFormat  yes
+   ```
 2. _This will enable the reading of time series of forcing variables from NetCDF._<br>
-   Remove the following line from the *.rvt file:<br>
+   Remove the following lines from the *.rvt file:<br>
    ```
    :Gauge
       :Latitude    54.4848
@@ -213,7 +215,7 @@ Things to do:
    :ObservationData HYDROGRAPH 1 m3/s
        :ReadFromNetCDF
             :FileNameNC     data_obs/Salmon-River-Near-Prince-George_Qobs_daily.nc
-            :VarNameNC      jobs
+            :VarNameNC      qobs
             :DimNamesNC     ntime
        :EndReadFromNetCDF
    :EndObservationData
