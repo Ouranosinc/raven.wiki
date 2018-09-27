@@ -40,7 +40,7 @@ Please be aware that you might need to replace the OSTRICH and RAVEN executables
 
 MOHYSE support was recently added to Raven and fully operational since Raven's SVN rev #142. It will be released in version 2.8.2. MOHYSE is fully emulated in Raven besides the support of negative AET/ soil moisture. This leads to minor differences between the MATLAB implementation received from Richard Arsenault and the Raven version.
 
-The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-mohyse-salmon.zip" download="matlab-mohyse-salmon.zip">here</a>. You can run it in MATLAB using:
+The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-mohyse-salmon.zip" download="matlab-mohyse-salmon.zip">here</a>. It yields an NSE of 0.3980. You can run it in MATLAB using:
 ```
    $ run_MOHYSE
 ```
@@ -60,7 +60,7 @@ The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouran
 
 The example setup used throughout all templates is the Salmon River near Prince George (gauge #08KC001). The data have been shared by Richard Arsenault. 
 
-The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-mohyse-salmon.zip" download="raven-mohyse-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of 0.0833. The ten parameters of the MOHYSE model are incorporated in the RAVEN model at the following places:
+The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-mohyse-salmon.zip" download="raven-mohyse-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of 0.3887 (compared to 0.3980 from MATLAB). The ten parameters of the MOHYSE model are incorporated in the RAVEN model at the following places:
 
 Name           | Example<br>Value | File   | Block                  | Parameter
 :------------- | :--------------- | :----  | :--------------------- | :-------------------------------------
@@ -80,7 +80,7 @@ You can run this setup the using:
    $ ./Raven_v28_MacOS.exe raven-mohyse-salmon -o output/
 ```
 
-The example **OSTRICH** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-mohyse-salmon.zip" download="ostrich-mohyse-salmon.zip">here</a>. It has a fixed random number seed, uses DDS with a budget of 50 function evaluations. The final best parameter set yields an NSE of 0.672.
+The example **OSTRICH** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-mohyse-salmon.zip" download="ostrich-mohyse-salmon.zip">here</a>. It has a fixed random number seed, uses DDS with a budget of 50 function evaluations. The final best parameter set yields an NSE of 0.6718.
 
 You can run this setup the using:
 ```
@@ -93,3 +93,34 @@ Please be aware that you might need to replace the OSTRICH and RAVEN executables
 ## Raven example setup for HMETS
 
 HMETS support will be added to Raven. It is not working yet but is supposed to be released in version 2.8.2. 
+
+The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-hmets-salmon.zip" download="matlab-hmets-salmon.zip">here</a>. It yields an NSE of 0.7109. You can run it in MATLAB using:
+```
+   $ run_HMETS
+```
+
+The 21 parameters of the HMETS model are incorporated in the RAVEN model at the following places:
+
+Name           | Example<br>Value | File   | Block                  | Parameter
+:------------- | :--------------- | :----  | :--------------------- | :-------------------------------------
+HMETS_PARA_1   |    9.5019        |        |                        | 
+HMETS_PARA_2   |    0.2774        |        |                        | 
+HMETS_PARA_3   |    6.3942        |        |                        | 
+HMETS_PARA_4   |    0.6884        |        |                        | 
+HMETS_PARA_5   |    1.2875        |        |                        | 
+HMETS_PARA_6   |    5.4134        |        |                        | 
+HMETS_PARA_7   |    2.3641        |        |                        | 
+HMETS_PARA_8   |    0.0973        |        |                        | 
+HMETS_PARA_9   |    0.0464        |        |                        | 
+HMETS_PARA_10  |    0.1998        |        |                        | 
+HMETS_PARA_11  |    0.0222        |        |                        | 
+HMETS_PARA_12  |   -1.0919        |        |                        | 
+HMETS_PARA_13  |    2.6851        |        |                        | 
+HMETS_PARA_14  |    0.3740        |        |                        | 
+HMETS_PARA_15  |    1.0000        |        |                        | 
+HMETS_PARA_16  |    0.4739        |        |                        | 
+HMETS_PARA_17  |    0.0114        |        |                        | 
+HMETS_PARA_18  |    0.0243        |        |                        | 
+HMETS_PARA_19  |    0.0069        |        |                        | 
+HMETS_PARA_20  |  310.7211        |        |                        | 
+HMETS_PARA_21  |  916.1947        |        |                        | 
