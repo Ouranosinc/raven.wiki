@@ -211,7 +211,6 @@ Things to do:
    Replace it with the following:
    ```
    :ObservationData HYDROGRAPH 1 m3/s
-       1954-01-01  0:00:00   1  20819
        :ReadFromNetCDF
             :FileNameNC     data_obs/Salmon-River-Near-Prince-George_Qobs_daily.nc
             :VarNameNC      jobs
