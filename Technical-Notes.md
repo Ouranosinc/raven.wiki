@@ -163,7 +163,7 @@ Things to do:
    ```
    and substitute it with the following:<br>
    ```
-   :Gauge meteo station 1
+   :Gauge meteorological forcings
       :Latitude    54.4848
       :Longitude -123.3659
       :Elevation  843.0
@@ -171,35 +171,35 @@ Things to do:
          :ReadFromNetCDF
             :FileNameNC     data_obs/Salmon-River-Near-Prince-George_meteo_daily.nc
             :VarNameNC      rain
-            :DimNamesNC     ntime
+            :DimNamesNC     time
          :EndReadFromNetCDF
       :EndData
       :Data SNOWFALL mm/d
          :ReadFromNetCDF
             :FileNameNC     data_obs/Salmon-River-Near-Prince-George_meteo_daily.nc
             :VarNameNC      snow
-            :DimNamesNC     ntime
+            :DimNamesNC     time
          :EndReadFromNetCDF
       :EndData
       :Data TEMP_MIN deg_C
          :ReadFromNetCDF
             :FileNameNC     data_obs/Salmon-River-Near-Prince-George_meteo_daily.nc
-            :VarNameNC      temp_min
-            :DimNamesNC     ntime
+            :VarNameNC      tmin
+            :DimNamesNC     time
          :EndReadFromNetCDF
       :EndData
       :Data TEMP_MAX deg_C
          :ReadFromNetCDF
             :FileNameNC     data_obs/Salmon-River-Near-Prince-George_meteo_daily.nc
-            :VarNameNC      temp_max
-            :DimNamesNC     ntime
+            :VarNameNC      tmax
+            :DimNamesNC     time
          :EndReadFromNetCDF
       :EndData
       :Data PET deg_C
          :ReadFromNetCDF
             :FileNameNC     data_obs/Salmon-River-Near-Prince-George_meteo_daily.nc
             :VarNameNC      pet
-            :DimNamesNC     ntime
+            :DimNamesNC     time
          :EndReadFromNetCDF
       :EndData
    :EndGauge
