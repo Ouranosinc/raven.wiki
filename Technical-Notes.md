@@ -212,7 +212,7 @@ Things to do:
    ```
    Replace it with the following:
    ```
-   :ObservationData HYDROGRAPH 1 m3/s
+   :ObservationData <sub-basin ID> 1 m3/s
        :ReadFromNetCDF
             :FileNameNC     data_obs/Salmon-River-Near-Prince-George_meteo_daily.nc
             :VarNameNC      qobs
@@ -220,4 +220,4 @@ Things to do:
        :EndReadFromNetCDF
    :EndObservationData
    ```
-   If there are multiple stations in this NetCDF file you need to specify `:StationIdx` specifying the station you want to read.
+   The `<sub-basin ID>` needs to correspond to the sub basin name specified in *.rvh in the `:SubBasins-:EndSubBasins` block. Look for the sub basin that is `Gauged = 1`. If there are multiple stations in this NetCDF file you need to specify `:StationIdx` specifying the station you want to read.
