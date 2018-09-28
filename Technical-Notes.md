@@ -216,8 +216,8 @@ Things to do:
        :ReadFromNetCDF
             :FileNameNC     data_obs/Salmon-River-Near-Prince-George_Qobs_daily.nc
             :VarNameNC      qobs
-            :DimNamesNC     ntime
+            :DimNamesNC     time
        :EndReadFromNetCDF
    :EndObservationData
    ```
-   If there are multiple stations in this NetCDF file you need to specify `:StationIdx` sepifing the station you want to read.
+   If there are multiple stations in this NetCDF file you need to specify `:StationIdx` specifying the station you want to read.
