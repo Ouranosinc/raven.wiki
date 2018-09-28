@@ -214,7 +214,7 @@ Things to do:
    ```
    :ObservationData HYDROGRAPH 1 m3/s
        :ReadFromNetCDF
-            :FileNameNC     data_obs/Salmon-River-Near-Prince-George_Qobs_daily.nc
+            :FileNameNC     data_obs/Salmon-River-Near-Prince-George_meteo_daily.nc
             :VarNameNC      qobs
             :DimNamesNC     time
        :EndReadFromNetCDF
