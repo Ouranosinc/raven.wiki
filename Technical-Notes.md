@@ -54,7 +54,7 @@ Please be aware that you might need to replace the OSTRICH and RAVEN executables
 
 ## Raven example setup for MOHYSE
 
-MOHYSE support was recently added to Raven and fully operational since Raven's SVN rev #142. It will be released in version 2.8.2. MOHYSE is fully emulated in Raven besides the support of negative AET/ soil moisture. This leads to minor differences between the MATLAB implementation received from Richard Arsenault and the Raven version.
+MOHYSE support was recently added to Raven and fully operational since Raven's SVN rev #144. It will be released in version 2.8.2. MOHYSE is fully emulated in Raven besides the support of negative AET/ soil moisture. This leads to minor differences between the MATLAB implementation received from Richard Arsenault and the Raven version.
 
 The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-mohyse-salmon.zip" download="matlab-mohyse-salmon.zip">here</a>. It yields an NSE of 0.3980. You can run it in MATLAB using:
 ```
