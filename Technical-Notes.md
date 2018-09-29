@@ -195,7 +195,7 @@ Things to do:
             :DimNamesNC     time
          :EndReadFromNetCDF
       :EndData
-      :Data PET deg_C
+      :Data PET mm/d
          :ReadFromNetCDF
             :FileNameNC     data_obs/Salmon-River-Near-Prince-George_meteo_daily.nc
             :VarNameNC      pet
