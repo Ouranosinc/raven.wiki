@@ -143,7 +143,7 @@ HMETS_PARA_21  |  916.1947        |        |                        |
 
 ## Switch RAVEN I/O to NetCDF
 
-All the above sample setups read inputs and write outputs as ASCII files. It is fairly easy to switch that to NetCDF. Julie has converted the inputs for the Salmon River catchment into NetCDF (download). 
+All the above sample setups read inputs and write outputs as ASCII files. It is fairly easy to switch that to NetCDF. Julie has converted the inputs for the Salmon River catchment into NetCDF (see data_obs folder in <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-salmon-nc.zip" download="raven-gr4j-salmon-nc.zip">example setup using NetCDF inputs (Download)</a>). 
 
 Things to do:
 1. _This will enable the writing of outputs to NetCDF._<br>
