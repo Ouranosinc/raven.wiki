@@ -212,7 +212,7 @@ Things to do:
    ```
    Replace it with the following:
    ```
-   :ObservationData <sub-basin ID> 1 m3/s
+   :ObservationData HYDROGRAPH <sub-basin ID> m3/s
        :ReadFromNetCDF
             :FileNameNC     data_obs/Salmon-River-Near-Prince-George_meteo_daily.nc
             :VarNameNC      qobs
