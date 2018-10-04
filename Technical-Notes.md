@@ -27,7 +27,22 @@ GR4J with Cema Neige support is incorporated in every major Raven version, for e
 
 The example setup used throughout all templates is the Salmon River near Prince George (gauge #08KC001). The data have been shared by Richard Arsenault. 
 
-The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-salmon.zip" download="raven-gr4j-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of -0.746. The six parameters of the GR4J and CemaNeige model are incorporated in the RAVEN model at the following places:
+The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-salmon.zip" download="raven-gr4j-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of -0.746. 
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/Ouranosinc/raven/wiki/figures/GR4J_raven_run.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 1</b>: Raven run of GR4J with CemaNeige. (a) Model outputs over the time period forcings are given. (b) The model outputs over a shorter period of time (line) and the observed discharge for this period (dots).<br>
+    </figcaption>
+    </font>
+</figure>
+
+
+***
+
+The six parameters of the GR4J and CemaNeige model are incorporated in the RAVEN model at the following places:
 
 Name           | Example<br>Value | File   | Block                  | Parameter
 :------------- | ---------------: | :----  | :--------------------- | :-------------------------------------
