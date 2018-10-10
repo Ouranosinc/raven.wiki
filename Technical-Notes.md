@@ -7,6 +7,8 @@ Table of Contents:
 4. [Example setups for HMETS](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)
 5. [Switch RAVEN I/O to NetCDF](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#switch-raven-io-to-netcdf)
 
+Find the a presentation introducing RAVEN and OSTRICH and points 1-5 <a href="https://github.com/Ouranosinc/raven/wiki/presentations/2018_10_10_PAVICS-hydro-kick-off-meeting_Julie-Mai.pdf" download="2018_10_10_PAVICS-hydro-kick-off-meeting_Julie-Mai.pdf">here (pdf)</a>.
+
 ## Overview of template setups for RAVEN and OSTRICH
 
 Program        | Model            | Catchment    | Performance<br>NSE | Description | Setup<br>(.zip)
