@@ -1,4 +1,4 @@
-## Presentations from the kick-off meeting (October 10, 2018):
+## Kick-off meeting (October 10, 2018):
 
 
 1- Kick-off meeting powerpoint (by Richard)
