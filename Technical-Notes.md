@@ -6,6 +6,7 @@ Table of Contents:
 3. [Example setups for MOHYSE](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse)
 4. [Example setups for HMETS](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)
 5. [Switch RAVEN I/O to NetCDF](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#switch-raven-io-to-netcdf)
+6. [Get access to Raven SVN](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#get-access-to-raven-svn)
 
 Find the presentation introducing RAVEN and OSTRICH and points 1-5 <a href="https://github.com/Ouranosinc/raven/wiki/presentations/2018_10_10_PAVICS-hydro-kick-off-meeting_Julie-Mai.pdf" download="2018_10_10_PAVICS-hydro-kick-off-meeting_Julie-Mai.pdf">here (pdf)</a>.
 
@@ -238,3 +239,11 @@ Things to do:
    :EndObservationData
    ```
    The `<sub-basin ID>` (e.g., gr4j-salmon) needs to correspond to the sub basin name specified in *.rvh in the `:SubBasins-:EndSubBasins` block. Look for the sub basin that is `Gauged = 1`. If there are multiple stations in this NetCDF file you need to specify `:StationIdx` specifying the station you want to read.
+
+## Get access to Raven SVN
+
+The Raven SVN is hosted by the Canadian Hydrological Model Stewardship (CHyMS) server at the NRC. To get an account there you need to fill out <a href="https://github.com/ouranosinc/raven/wiki/misc/Example_RequestNewCHyMSAccount.docx" download="Example_RequestNewCHyMSAccount.docx">this document</a> and send it to <a href="mailto:alan.barton@nrc-cnrc.gc.ca">Alan Barton</a> at the NRC. 
+
+If you have already a CHyMS account and you are only applying for access to the Raven SVN, you need to fill out <a href="https://github.com/ouranosinc/raven/wiki/misc/Example_RequestAccessToAnotherCHyMSProject.docx" download="Example_RequestAccessToAnotherCHyMSProject.docx">this document</a> and send it to <a href="mailto:alan.barton@nrc-cnrc.gc.ca">Alan Barton</a>.
+
+You may want to cc <a href="mailto:jrcraig@uwaterloo.ca">James Craig</a> on these emails such that he knows who has access to the Raven SVN.
