@@ -136,27 +136,27 @@ The 21 parameters of the HMETS model are incorporated in the RAVEN model at the 
 
 Name           | Example<br>Value | File   | Block                  | Parameter
 :------------- | ---------------: | :----  | :--------------------- | :-------------------------------------
-HMETS_PARA_1   |    9.5019        |        |                        | 
-HMETS_PARA_2   |    0.2774        |        |                        | 
-HMETS_PARA_3   |    6.3942        |        |                        | 
-HMETS_PARA_4   |    0.6884        |        |                        | 
-HMETS_PARA_5   |    1.2875        |        |                        | 
-HMETS_PARA_6   |    5.4134        |        |                        | 
-HMETS_PARA_7   |    2.3641        |        |                        | 
-HMETS_PARA_8   |    0.0973        |        |                        | 
-HMETS_PARA_9   |    0.0464        |        |                        | 
-HMETS_PARA_10  |    0.1998        |        |                        | 
-HMETS_PARA_11  |    0.0222        |        |                        | 
-HMETS_PARA_12  |   -1.0919        |        |                        | 
-HMETS_PARA_13  |    2.6851        |        |                        | 
-HMETS_PARA_14  |    0.3740        |        |                        | 
-HMETS_PARA_15  |    1.0000        |        |                        | 
-HMETS_PARA_16  |    0.4739        |        |                        | 
-HMETS_PARA_17  |    0.0114        |        |                        | 
-HMETS_PARA_18  |    0.0243        |        |                        | 
-HMETS_PARA_19  |    0.0069        |        |                        | 
-HMETS_PARA_20  |  310.7211        |        |                        | 
-HMETS_PARA_21  |  916.1947        |        |                        | 
+HMETS_PARA_1   |    9.5019        | rvp    | :LandUseParameterList  | GAMMA_SHAPE
+HMETS_PARA_2   |    0.2774        | rvp    | :LandUseParameterList  | GAMMA_SCALE
+HMETS_PARA_3   |    6.3942        | rvp    | :LandUseParameterList  | GAMMA_SHAPE2
+HMETS_PARA_4   |    0.6884        | rvp    | :LandUseParameterList  | GAMMA_SCALE2
+HMETS_PARA_5   |    1.2875        | rvp    | :LandUseParameterList  | MIN_MELT_FACTOR
+HMETS_PARA_6   |    5.4134        | rvp    | :LandUseParameterList  | MAX_MELT_FACTOR = HMETS_PARA_5 + HMETS_PARA_6 = 6.7009
+HMETS_PARA_7   |    2.3641        | rvp    | :LandUseParameterList  | DD_MELT_TEMP
+HMETS_PARA_8   |    0.0973        | rvp    | :LandUseParameterList  | DD_AGGRADATION
+HMETS_PARA_9   |    0.0464        | rvp    | :GlobalParameter       | SNOW_SWI_MIN
+HMETS_PARA_10  |    0.1998        | rvp    | :GlobalParameter       | SNOW_SWI_MAX = HMETS_PARA_9 + HMETS_PARA_10 = 0.2462
+HMETS_PARA_11  |    0.0222        | rvp    | :GlobalParameter       | SWI_REDUCT_COEFF
+HMETS_PARA_12  |   -1.0919        | rvp    | :LandUseParameterList  | DD_REFREEZE_TEMP
+HMETS_PARA_13  |    2.6851        | rvp    | :LandUseParameterList  | REFREEZE_FACTOR
+HMETS_PARA_14  |    0.3740        | rvp    | :LandUseParameterList  | REFREEZE_EXP
+HMETS_PARA_15  |    1.0000        | rvp    | :SoilParameterList     | PET_CORRECTION (1st layer)
+HMETS_PARA_16  |    0.4739        | rvp    | :LandUseParameterList  | HMETS_RUNOFF_COEFF
+HMETS_PARA_17  |    0.0114        | rvp    | :SoilParameterList     | PERC_COEFF (1st layer)
+HMETS_PARA_18  |    0.0243        | rvp    | :SoilParameterList     | BASEFLOW_COEFF (1st layer)
+HMETS_PARA_19  |    0.0069        | rvp    | :SoilParameterList     | BASEFLOW_COEFF (2nd layer)
+HMETS_PARA_20  |  310.7211        | rvp    | :SoilProfiles          | thickness of 1st layer in [m] (not [mm])
+HMETS_PARA_21  |  916.1947        | rvp    | :SoilProfiles          | thickness of 2nd layer in [m] (not [mm]) 
 
 ## Switch RAVEN I/O to NetCDF
 
