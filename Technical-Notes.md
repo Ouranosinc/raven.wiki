@@ -84,7 +84,7 @@ The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouran
     <img src="https://github.com/Ouranosinc/raven/wiki/figures/MOHYSE_comparison.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 1</b>: Comparison of Matlab and Raven implementation of MOHYSE. (a) Model outputs over the time period forcings are given. (b) The differences in the model outputs. (c) The model outputs of both implementations over a shorter period of time (lines) and the observed discharge for this period (dots).<br>
+    <figcaption width="50%"> <b>Figure 2</b>: Comparison of Matlab (grey line) and Raven (blue line) implementation of MOHYSE. (a) Model outputs over the time period forcings are given. (b) The differences in the model outputs. (c) The model outputs of both implementations over a shorter period of time (lines) and the observed discharge for this period (dots).<br>
     </figcaption>
     </font>
 </figure>
@@ -128,12 +128,26 @@ Please be aware that you might need to replace the OSTRICH and RAVEN executables
 
 HMETS support will be added to Raven. It is not working yet but is supposed to be released in version 2.8.2. 
 
-The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-hmets-salmon.zip" download="matlab-hmets-salmon.zip">here</a>. It yields an NSE of 0.7109. You can run it in MATLAB using:
+The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-hmets-salmon.zip" download="matlab-hmets-salmon.zip">here</a>. It yields an NSE of 0.6434. You can run it in MATLAB using:
 ```
    $ run_HMETS
 ```
 
-The 21 parameters of the HMETS model are incorporated in the RAVEN model at the following places:
+<figure>
+    <p align="center">
+    <img src="https://github.com/Ouranosinc/raven/wiki/figures/HMETS_comparison.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 3</b>: Comparison of Matlab (grey line) and Raven (blue line) implementation of HMETS. (a) Model outputs over the time period forcings are given. (b) The differences in the model outputs. (c) The model outputs of both implementations over a shorter period of time (lines) and the observed discharge for this period (dots).<br>
+    </figcaption>
+    </font>
+</figure>
+
+***
+
+The example setup used throughout all templates is the Salmon River near Prince George (gauge #08KC001). The data have been shared by Richard Arsenault. 
+
+The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hmets-salmon.zip" download="raven-hmets-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of 0.6367 (compared to 0.6434 from MATLAB). The 21 parameters of the HMETS model are incorporated in the RAVEN model at the following places:
 
 Name           | Example<br>Value | File   | Block                  | Parameter
 :------------- | ---------------: | :----  | :--------------------- | :-------------------------------------
