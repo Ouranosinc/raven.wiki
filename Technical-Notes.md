@@ -15,13 +15,13 @@ Find the presentation introducing RAVEN and OSTRICH and points 1-5 <a href="http
 Program        | Model            | Catchment    | Performance<br>NSE | Description | Setup<br>(.zip)
 :------------- | :--------------- | :----------  | -----------------: | :---------- | :--------------
 MATLAB         | GR4J+CemaNeige   | Salmon River | n/a                | n/a         | n/a
-RAVEN          | GR4J+CemaNeige   | Salmon River | -0.74610           | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-gr4j-with-cema-neige) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-salmon.zip" download="raven-gr4j-salmon.zip">Download</a>
+RAVEN          | GR4J+CemaNeige   | Salmon River | -0.7461            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-gr4j-with-cema-neige) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-salmon.zip" download="raven-gr4j-salmon.zip">Download</a>
 OSTRICH        | GR4J+CemaNeige   | Salmon River | 0.5953             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-gr4j-with-cema-neige) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-gr4j-salmon.zip" download="ostrich-gr4j-salmon.zip">Download</a>
 MATLAB         | MOHYSE           | Salmon River | 0.3980             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-mohyse-salmon.zip" download="matlab-mohyse-salmon.zip">Download</a>
 RAVEN          | MOHYSE           | Salmon River | 0.3887             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-mohyse-salmon.zip" download="raven-mohyse-salmon.zip">Download</a>
 OSTRICH        | MOHYSE           | Salmon River | 0.6718             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-mohyse-salmon.zip" download="ostrich-mohyse-salmon.zip">Download</a>
-MATLAB         | HMETS            | Salmon River | 0.7109             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-hmets-salmon.zip" download="matlab-hmets-salmon.zip">Download</a>
-RAVEN          | HMETS            | Salmon River | Pending            | Pending     | Pending
+MATLAB         | HMETS            | Salmon River | 0.6434             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-hmets-salmon.zip" download="matlab-hmets-salmon.zip">Download</a>
+RAVEN          | HMETS            | Salmon River | 0.6367            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hmets-salmon.zip" download="raven-hmets-salmon.zip">Download</a>
 OSTRICH        | HMETS            | Salmon River | Pending            | Pending     | Pending 
 
 ## Example setups for GR4J with Cema Neige
@@ -84,7 +84,7 @@ The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouran
     <img src="https://github.com/Ouranosinc/raven/wiki/figures/MOHYSE_comparison.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 1</b>: Comparison of Matlab and Raven implementation of MOHYSE. (a) Model outputs over the time period forcings are given. (b) The differences in the model outputs. (c) The model outputs of both implementations over a shorter period of time (lines) and the observed discharge for this period (dots).<br>
+    <figcaption width="50%"> <b>Figure 2</b>: Comparison of Matlab (grey line) and Raven (blue line) implementation of MOHYSE. (a) Model outputs over the time period forcings are given. (b) The differences in the model outputs. (c) The model outputs of both implementations over a shorter period of time (lines) and the observed discharge for this period (dots).<br>
     </figcaption>
     </font>
 </figure>
@@ -128,12 +128,26 @@ Please be aware that you might need to replace the OSTRICH and RAVEN executables
 
 HMETS support will be added to Raven. It is not working yet but is supposed to be released in version 2.8.2. 
 
-The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-hmets-salmon.zip" download="matlab-hmets-salmon.zip">here</a>. It yields an NSE of 0.7109. You can run it in MATLAB using:
+The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-hmets-salmon.zip" download="matlab-hmets-salmon.zip">here</a>. It yields an NSE of 0.6434. You can run it in MATLAB using:
 ```
    $ run_HMETS
 ```
 
-The 21 parameters of the HMETS model are incorporated in the RAVEN model at the following places:
+<figure>
+    <p align="center">
+    <img src="https://github.com/Ouranosinc/raven/wiki/figures/HMETS_comparison.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 3</b>: Comparison of Matlab (grey line) and Raven (blue line) implementation of HMETS. (a) Model outputs over the time period forcings are given. (b) The differences in the model outputs. (c) The model outputs of both implementations over a shorter period of time (lines) and the observed discharge for this period (dots).<br>
+    </figcaption>
+    </font>
+</figure>
+
+***
+
+The example setup used throughout all templates is the Salmon River near Prince George (gauge #08KC001). The data have been shared by Richard Arsenault. 
+
+The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hmets-salmon.zip" download="raven-hmets-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of 0.6367 (compared to 0.6434 from MATLAB). The 21 parameters of the HMETS model are incorporated in the RAVEN model at the following places:
 
 Name           | Example<br>Value | File   | Block                  | Parameter
 :------------- | ---------------: | :----  | :--------------------- | :-------------------------------------
