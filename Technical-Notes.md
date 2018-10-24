@@ -18,11 +18,11 @@ MATLAB         | GR4J+CemaNeige   | Salmon River | n/a                | n/a     
 RAVEN          | GR4J+CemaNeige   | Salmon River | -0.7461            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-gr4j-with-cema-neige) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-salmon.zip" download="raven-gr4j-salmon.zip">Download</a>
 OSTRICH        | GR4J+CemaNeige   | Salmon River | 0.5953             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-gr4j-with-cema-neige) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-gr4j-salmon.zip" download="ostrich-gr4j-salmon.zip">Download</a>
 MATLAB         | MOHYSE           | Salmon River | 0.3980             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-mohyse-salmon.zip" download="matlab-mohyse-salmon.zip">Download</a>
-RAVEN          | MOHYSE           | Salmon River | 0.3887             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-mohyse-salmon.zip" download="raven-mohyse-salmon.zip">Download</a>
-OSTRICH        | MOHYSE           | Salmon River | 0.6718             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-mohyse-salmon.zip" download="ostrich-mohyse-salmon.zip">Download</a>
+RAVEN          | MOHYSE           | Salmon River | 0.3911             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-mohyse-salmon.zip" download="raven-mohyse-salmon.zip">Download</a>
+OSTRICH        | MOHYSE           | Salmon River | 0.6583             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-mohyse-salmon.zip" download="ostrich-mohyse-salmon.zip">Download</a>
 MATLAB         | HMETS            | Salmon River | 0.6434             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-hmets-salmon.zip" download="matlab-hmets-salmon.zip">Download</a>
-RAVEN          | HMETS            | Salmon River | 0.6367            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hmets-salmon.zip" download="raven-hmets-salmon.zip">Download</a>
-OSTRICH        | HMETS            | Salmon River | Pending            | Pending     | Pending 
+RAVEN          | HMETS            | Salmon River | 0.6369            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hmets-salmon.zip" download="raven-hmets-salmon.zip">Download</a>
+OSTRICH        | HMETS            | Salmon River | 0.6350            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)     | <a href="https://github.com/Ouranosinc/raven/wiki/ostrich-template-setups/ostrich-hmets-salmon.zip" download="ostrich-hmets-salmon.zip">Download</a>
 
 ## Example setups for GR4J with Cema Neige
 
@@ -30,7 +30,7 @@ GR4J with Cema Neige support is incorporated in every major Raven version, for e
 
 The example setup used throughout all templates is the Salmon River near Prince George (gauge #08KC001). The data have been shared by Richard Arsenault. 
 
-The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-salmon.zip" download="raven-gr4j-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of -0.746. 
+The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-salmon.zip" download="raven-gr4j-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of -0.7461. 
 
 <figure>
     <p align="center">
@@ -58,10 +58,10 @@ CEMANEIGE_X2   |   0.250          | rvp    | :GlobalParameter       | :AirSnowCo
 
 You can run this setup the using:
 ```
-   $ ./Raven_v282_MacOS.exe raven-gr4j-salmon -o output/
+   $ ./Raven_rev153_MacOS.exe raven-gr4j-salmon -o output/
 ```
 
-The example **OSTRICH** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-gr4j-salmon.zip" download="ostrich-gr4j-salmon.zip">here</a>. It has a fixed random number seed, uses DDS with a budget of 50 function evaluations. The final best parameter set yields an NSE of 0.595.
+The example **OSTRICH** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-gr4j-salmon.zip" download="ostrich-gr4j-salmon.zip">here</a>. It has a fixed random number seed, uses DDS with a budget of 50 function evaluations. The final best parameter set yields an NSE of 0.5953.
 
 You can run this setup the using:
 ```
@@ -72,7 +72,7 @@ Please be aware that you might need to replace the OSTRICH and RAVEN executables
 
 ## Example setups for MOHYSE
 
-MOHYSE support was recently added to Raven and fully operational since Raven's SVN rev #144. It will be released in version 2.8.2. MOHYSE is fully emulated in Raven besides the support of negative AET/ soil moisture. This leads to minor differences between the MATLAB implementation received from Richard Arsenault and the Raven version.
+MOHYSE support was recently added to Raven and fully operational since Raven's SVN rev #153 (<a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/Raven_rev153.zip" download="Raven_rev153.zip">.zip</a>). MOHYSE is fully emulated in Raven besides the support of negative AET/ soil moisture. This leads to minor differences between the MATLAB implementation received from Richard Arsenault and the Raven version.
 
 The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-mohyse-salmon.zip" download="matlab-mohyse-salmon.zip">here</a>. It yields an NSE of 0.3980. You can run it in MATLAB using:
 ```
@@ -94,7 +94,7 @@ The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouran
 
 The example setup used throughout all templates is the Salmon River near Prince George (gauge #08KC001). The data have been shared by Richard Arsenault. 
 
-The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-mohyse-salmon.zip" download="raven-mohyse-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of 0.3887 (compared to 0.3980 from MATLAB). The ten parameters of the MOHYSE model are incorporated in the RAVEN model at the following places:
+The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-mohyse-salmon.zip" download="raven-mohyse-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of 0.3911 (compared to 0.3980 from MATLAB). The ten parameters of the MOHYSE model are incorporated in the RAVEN model at the following places:
 
 Name           | Example<br>Value | File   | Block                  | Parameter
 :------------- | ---------------: | :----  | :--------------------- | :-------------------------------------
@@ -107,14 +107,16 @@ MOHYSE_PARA_6  | 0.0621           | rvp    | :SoilParameterList     |   PERC_COE
 MOHYSE_PARA_7  | 0.0273           | rvp    | :SoilParameterList     |   BASEFLOW_COEFF (TOPSOIL)
 MOHYSE_PARA_8  | 0.0453           | rvp    | :SoilParameterList     |   BASEFLOW_COEFF (GWSOIL)
 MOHYSE_PARA_9  | 0.9039           | rvh    | :SubBasinProperties    |   GAMMA_SHAPE
-MOHYSE_PARA_10 | 5.6167           | rvh    | :SubBasinProperties    |   TIME_CONC = MOHYSE_PARA_10 / 0.3 = 18.7223333
+MOHYSE_PARA_10 | 5.6167           | rvh    | :SubBasinProperties    |   GAMMA_SCALE = 1.0 / MOHYSE_PARA_10 = 0.178<sup>1)</sup>
+
+<sup>1)</sup> This parameter needs to be implemented as _tied parameter_ for calibration (see `ostIn.txt` in Ostrich template setup).
 
 You can run this setup the using:
 ```
-   $ ./Raven_v28_MacOS.exe raven-mohyse-salmon -o output/
+   $ ./Raven_rev153_MacOS.exe raven-mohyse-salmon -o output/
 ```
 
-The example **OSTRICH** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-mohyse-salmon.zip" download="ostrich-mohyse-salmon.zip">here</a>. It has a fixed random number seed, uses DDS with a budget of 50 function evaluations. The final best parameter set yields an NSE of 0.6718.
+The example **OSTRICH** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-mohyse-salmon.zip" download="ostrich-mohyse-salmon.zip">here</a>. It has a fixed random number seed, uses DDS with a budget of 50 function evaluations. The final best parameter set yields an NSE of 0.6583.
 
 You can run this setup the using:
 ```
@@ -126,7 +128,7 @@ Please be aware that you might need to replace the OSTRICH and RAVEN executables
 
 ## Example setups for HMETS
 
-HMETS support will be added to Raven. It is not working yet but is supposed to be released in version 2.8.2. 
+HMETS support was recently added to Raven and fully operational since Raven's SVN rev #153 (<a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/Raven_rev153.zip" download="Raven_rev153.zip">.zip</a>). HMETS is more or less fully emulated in Raven with the exception of some early/mid-winter rain-on-snow events that are different due to the splitting of precipitation and snow balance operations in Raven.  This leads to minor differences between the MATLAB implementation received from Richard Arsenault and the Raven version.
 
 The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-hmets-salmon.zip" download="matlab-hmets-salmon.zip">here</a>. It yields an NSE of 0.6434. You can run it in MATLAB using:
 ```
@@ -147,7 +149,7 @@ The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouran
 
 The example setup used throughout all templates is the Salmon River near Prince George (gauge #08KC001). The data have been shared by Richard Arsenault. 
 
-The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hmets-salmon.zip" download="raven-hmets-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of 0.6367 (compared to 0.6434 from MATLAB). The 21 parameters of the HMETS model are incorporated in the RAVEN model at the following places:
+The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hmets-salmon.zip" download="raven-hmets-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of 0.6369 (compared to 0.6434 from MATLAB). The 21 parameters of the HMETS model are incorporated in the RAVEN model at the following places:
 
 Name           | Example<br>Value | File   | Block                  | Parameter
 :------------- | ---------------: | :----  | :--------------------- | :-------------------------------------
@@ -156,11 +158,11 @@ HMETS_PARA_2   |    0.2774        | rvp    | :LandUseParameterList  | GAMMA_SCAL
 HMETS_PARA_3   |    6.3942        | rvp    | :LandUseParameterList  | GAMMA_SHAPE2
 HMETS_PARA_4   |    0.6884        | rvp    | :LandUseParameterList  | GAMMA_SCALE2
 HMETS_PARA_5   |    1.2875        | rvp    | :LandUseParameterList  | MIN_MELT_FACTOR
-HMETS_PARA_6   |    5.4134        | rvp    | :LandUseParameterList  | MAX_MELT_FACTOR = HMETS_PARA_5 + HMETS_PARA_6 = 6.7009
+HMETS_PARA_6   |    5.4134        | rvp    | :LandUseParameterList  | MAX_MELT_FACTOR = HMETS_PARA_5 + HMETS_PARA_6 = 6.7009<sup>1)</sup>
 HMETS_PARA_7   |    2.3641        | rvp    | :LandUseParameterList  | DD_MELT_TEMP
 HMETS_PARA_8   |    0.0973        | rvp    | :LandUseParameterList  | DD_AGGRADATION
 HMETS_PARA_9   |    0.0464        | rvp    | :GlobalParameter       | SNOW_SWI_MIN
-HMETS_PARA_10  |    0.1998        | rvp    | :GlobalParameter       | SNOW_SWI_MAX = HMETS_PARA_9 + HMETS_PARA_10 = 0.2462
+HMETS_PARA_10  |    0.1998        | rvp    | :GlobalParameter       | SNOW_SWI_MAX = HMETS_PARA_9 + HMETS_PARA_10 = 0.2462<sup>1)</sup>
 HMETS_PARA_11  |    0.0222        | rvp    | :GlobalParameter       | SWI_REDUCT_COEFF
 HMETS_PARA_12  |   -1.0919        | rvp    | :LandUseParameterList  | DD_REFREEZE_TEMP
 HMETS_PARA_13  |    2.6851        | rvp    | :LandUseParameterList  | REFREEZE_FACTOR
@@ -170,8 +172,25 @@ HMETS_PARA_16  |    0.4739        | rvp    | :LandUseParameterList  | HMETS_RUNO
 HMETS_PARA_17  |    0.0114        | rvp    | :SoilParameterList     | PERC_COEFF (1st layer)
 HMETS_PARA_18  |    0.0243        | rvp    | :SoilParameterList     | BASEFLOW_COEFF (1st layer)
 HMETS_PARA_19  |    0.0069        | rvp    | :SoilParameterList     | BASEFLOW_COEFF (2nd layer)
-HMETS_PARA_20  |  310.7211        | rvp    | :SoilProfiles          | thickness of 1st layer in [m] (not [mm])
-HMETS_PARA_21  |  916.1947        | rvp    | :SoilProfiles          | thickness of 2nd layer in [m] (not [mm]) 
+HMETS_PARA_20  |  310.7211        | rvp <br> rvc <br> rvc | :SoilProfiles <br> :UniformInitialConditions <br> :HRUStateVariableTable          | thickness of 1st layer = 0.3107 [m] (not [mm]) <br> SOIL[0] = HMETS_PARA_20 / 2.0 = 155.3 [mm]<sup>1)</sup> <br> SOIL[0] = HMETS_PARA_20 / 2.0 = 155.3 [mm]<sup>1)</sup>
+HMETS_PARA_21  |  916.1947        | rvp <br> rvc <br> rvc | :SoilProfiles <br> :UniformInitialConditions <br> :HRUStateVariableTable           | thickness of 2nd layer = 0.9162 [m] (not [mm]) <br> SOIL[1] = HMETS_PARA_21 / 2.0 = 458.1 [mm]<sup>1)</sup> <br> SOIL[1] = HMETS_PARA_21 / 2.0 = 458.1 [mm]<sup>1)</sup>
+
+<sup>1)</sup> This parameter needs to be implemented as _tied parameter_ for calibration (see `ostIn.txt` in Ostrich template setup).
+
+You can run this setup the using:
+```
+   $ ./Raven_rev153_MacOS.exe raven-hmets-salmon -o output/
+```
+
+The example **OSTRICH** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-hmets-salmon.zip" download="ostrich-mohyse-salmon.zip">here</a>. It has a fixed random number seed, uses DDS with a budget of 50 function evaluations. The final best parameter set yields an NSE of 0.6350.
+
+You can run this setup the using:
+```
+   $ ./Ostrich_v20171219_GCC_MacOS.exe
+```
+
+Please be aware that you might need to replace the OSTRICH and RAVEN executables in the example setups with executables compiled on your system. It comes only with MacOS executables. :)
+
 
 ## Switch RAVEN I/O to NetCDF
 
