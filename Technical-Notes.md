@@ -172,8 +172,12 @@ HMETS_PARA_16  |    0.4739        | rvp    | :LandUseParameterList  | HMETS_RUNO
 HMETS_PARA_17  |    0.0114        | rvp    | :SoilParameterList     | PERC_COEFF (1st layer)
 HMETS_PARA_18  |    0.0243        | rvp    | :SoilParameterList     | BASEFLOW_COEFF (1st layer)
 HMETS_PARA_19  |    0.0069        | rvp    | :SoilParameterList     | BASEFLOW_COEFF (2nd layer)
-HMETS_PARA_20  |  310.7211        | rvp <br> rvc <br> rvc | :SoilProfiles <br> :UniformInitialConditions <br> :HRUStateVariableTable          | thickness of 1st layer = 0.3107 [m] (not [mm]) <br> SOIL[0] = HMETS_PARA_20 / 2.0 = 155.3 [mm]<sup>1)</sup> <br> SOIL[0] = HMETS_PARA_20 / 2.0 = 155.3 [mm]<sup>1)</sup>
-HMETS_PARA_21  |  916.1947        | rvp <br> rvc <br> rvc | :SoilProfiles <br> :UniformInitialConditions <br> :HRUStateVariableTable           | thickness of 2nd layer = 0.9162 [m] (not [mm]) <br> SOIL[1] = HMETS_PARA_21 / 2.0 = 458.1 [mm]<sup>1)</sup> <br> SOIL[1] = HMETS_PARA_21 / 2.0 = 458.1 [mm]<sup>1)</sup>
+HMETS_PARA_20  |  310.7211        | rvp    | :SoilProfiles          | thickness of 1st layer = 0.3107 [m] (not [mm]) 
+"              |  "               | rvc    | :UniformInitialConditions | SOIL[0] = HMETS_PARA_20 / 2.0 = 155.3 [mm]<sup>1)</sup> 
+"              |  "               | rvc    | :HRUStateVariableTable | SOIL[0] = HMETS_PARA_20 / 2.0 = 155.3 [mm]<sup>1)</sup>
+HMETS_PARA_21  |  916.1947        | rvp    | :SoilProfiles          | thickness of 2nd layer = 0.9162 [m] (not [mm]) 
+"              |  "               | rvc    | :UniformInitialConditions | SOIL[1] = HMETS_PARA_21 / 2.0 = 458.1 [mm]<sup>1)</sup> 
+"              |  "               | rvc    | :HRUStateVariableTable | SOIL[1] = HMETS_PARA_21 / 2.0 = 458.1 [mm]<sup>1)</sup>
 
 <sup>1)</sup> This parameter needs to be implemented as _tied parameter_ for calibration (see `ostIn.txt` in Ostrich template setup).
 
