@@ -25,8 +25,8 @@ MATLAB         | HMETS            | Salmon River | 0.6434             | [Link](h
 RAVEN          | HMETS            | Salmon River | 0.6369            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hmets-salmon.zip" download="raven-hmets-salmon.zip">Download</a>
 OSTRICH        | HMETS            | Salmon River | 0.6350            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)     | <a href="https://github.com/Ouranosinc/raven/wiki/ostrich-template-setups/ostrich-hmets-salmon.zip" download="ostrich-hmets-salmon.zip">Download</a>
 MATLAB         | HBV-EC           | Salmon River | n/a                | n/a         | n/a
-RAVEN          | HBV-EC           | Salmon River | 0.6369            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hbv)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hbv-salmon.zip" download="raven-hbv-salmon.zip">Download</a>
-OSTRICH        | HBV-EC           | Salmon River | 0.6350            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hbv)     | <a href="https://github.com/Ouranosinc/raven/wiki/ostrich-template-setups/ostrich-hbv-salmon.zip" download="ostrich-hbv-salmon.zip">Download</a>
+RAVEN          | HBV-EC           | Salmon River | -0.8093            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hbv)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hbv-salmon.zip" download="raven-hbv-salmon.zip">Download</a>
+OSTRICH        | HBV-EC           | Salmon River | ???                | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hbv)     | <a href="https://github.com/Ouranosinc/raven/wiki/ostrich-template-setups/ostrich-hbv-salmon.zip" download="ostrich-hbv-salmon.zip">Download</a>
 
 ## Example setups for GR4J with Cema Neige
 
@@ -191,6 +191,53 @@ You can run this setup the using:
 ```
 
 The example **OSTRICH** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-hmets-salmon.zip" download="ostrich-mohyse-salmon.zip">here</a>. It has a fixed random number seed, uses DDS with a budget of 50 function evaluations. The final best parameter set yields an NSE of 0.6350.
+
+You can run this setup the using:
+```
+   $ ./Ostrich_v20171219_GCC_MacOS.exe
+```
+
+Please be aware that you might need to replace the OSTRICH and RAVEN executables in the example setups with executables compiled on your system. It comes only with MacOS executables. :)
+
+
+
+## Example setups for Environment Canada's version of HBV
+
+HBV-EC support is incorporated in every major Raven version, for example, version 2.8 downloadable from [here](http://raven.uwaterloo.ca/Downloads.html). See the `Alouette2` example in the Raven Tutorials.
+
+The example setup used throughout all templates is the Salmon River near Prince George (gauge #08KC001). The data have been shared by Richard Arsenault. 
+
+The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hbv-salmon.zip" download="raven-hbv-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of -0.8093. 
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/Ouranosinc/raven/wiki/figures/HBV_raven_run.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 1</b>: Raven run of HBV-EC. (a) Model outputs over the time period forcings are given. (b) The model outputs over a shorter period of time (line) and the observed discharge for this period (dots).<br>
+    </figcaption>
+    </font>
+</figure>
+
+
+***
+
+The ???? parameters of the HBV-EC model are incorporated in the RAVEN model at the following places:
+
+Name           | Example<br>Value | File   | Block                  | Parameter
+:------------- | ---------------: | :----  | :--------------------- | :-------------------------------------
+HBV_PARA_01    |   ???            | rvp    | ???                    | ???
+HBV_PARA_02    |   ???            | rvp    | ???                    | ???
+HBV_PARA_03    |   ???            | rvp    | ???                    | ???
+HBV_PARA_04    |   ???            | rvp    | ???                    | ???
+HBV_PARA_05    |   ???            | rvp    | ???                    | ???
+
+You can run this setup the using:
+```
+   $ ./Raven_rev153_MacOS.exe raven-hbv-salmon -o output/
+```
+
+The example **OSTRICH** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-hbv-salmon.zip" download="ostrich-hbv-salmon.zip">here</a>. It has a fixed random number seed, uses DDS with a budget of 50 function evaluations. The final best parameter set yields an NSE of ???.
 
 You can run this setup the using:
 ```
