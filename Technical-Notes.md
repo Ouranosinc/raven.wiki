@@ -203,7 +203,7 @@ Please be aware that you might need to replace the OSTRICH and RAVEN executables
 
 ## Example setups for Environment Canada's version of HBV
 
-HBV-EC support is incorporated in every major Raven version, for example, version 2.8 downloadable from [here](http://raven.uwaterloo.ca/Downloads.html). See the `Alouette2` example in the Raven Tutorials.
+HBV-EC support is incorporated in every major Raven version, for example, version 2.8 downloadable from [here](http://raven.uwaterloo.ca/Downloads.html). See the `Alouette2` example in the [Raven Tutorials](http://raven.uwaterloo.ca/files/RavenTutorialFiles.zip).
 
 The example setup used throughout all templates is the Salmon River near Prince George (gauge #08KC001). The data have been shared by Richard Arsenault. 
 
