@@ -9,7 +9,7 @@ Table of Contents:
 6. [Switch RAVEN I/O to NetCDF](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#switch-raven-io-to-netcdf)
 7. [Get access to Raven SVN](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#get-access-to-raven-svn)
 
-Find the presentation introducing RAVEN and OSTRICH and points 1-5 <a href="https://github.com/Ouranosinc/raven/wiki/presentations/2018_10_10_PAVICS-hydro-kick-off-meeting_Julie-Mai.pdf" download="2018_10_10_PAVICS-hydro-kick-off-meeting_Julie-Mai.pdf">here (pdf)</a>.
+**Download** <a href="https://github.com/Ouranosinc/raven/wiki/presentations/2018_10_10_PAVICS-hydro-kick-off-meeting_Julie-Mai.pdf" download="2018_10_10_PAVICS-hydro-kick-off-meeting_Julie-Mai.pdf">(.pdf)</a> presentation introducing RAVEN and OSTRICH and points 1-4 and 6,7 above<br>
 
 **Download** (<a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/Raven_rev157.zip" download="Raven_rev157.zip">.zip</a>) Raven source code (rev 157)<br>
 **Download** (<a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/Ostrich_2017-12-19_plus_progressJSON.zip" download="Ostrich_2017-12-19_plus_progressJSON.zip">.zip</a>) Ostrich source code (v 2017-12-19 incl. progress file in JSON format)
