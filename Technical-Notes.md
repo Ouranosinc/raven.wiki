@@ -11,8 +11,8 @@ Table of Contents:
 
 Find the presentation introducing RAVEN and OSTRICH and points 1-5 <a href="https://github.com/Ouranosinc/raven/wiki/presentations/2018_10_10_PAVICS-hydro-kick-off-meeting_Julie-Mai.pdf" download="2018_10_10_PAVICS-hydro-kick-off-meeting_Julie-Mai.pdf">here (pdf)</a>.
 
-Raven source code (rev 157): Download (<a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/Raven_rev157.zip" download="Raven_rev157.zip">.zip</a>)<br>
-Ostrich source code (v 2017-12-19 incl. progress file in JSON format): Download (<a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/Ostrich_2017-12-19_plus_progressJSON.zip" download="Ostrich_2017-12-19_plus_progressJSON.zip">.zip</a>)
+**Download** (<a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/Raven_rev157.zip" download="Raven_rev157.zip">.zip</a>) Raven source code (rev 157)<br>
+**Download** (<a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/Ostrich_2017-12-19_plus_progressJSON.zip" download="Ostrich_2017-12-19_plus_progressJSON.zip">.zip</a>) Ostrich source code (v 2017-12-19 incl. progress file in JSON format)
 
 ## Overview of template setups for RAVEN and OSTRICH
 
