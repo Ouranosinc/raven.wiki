@@ -11,6 +11,9 @@ Table of Contents:
 
 Find the presentation introducing RAVEN and OSTRICH and points 1-5 <a href="https://github.com/Ouranosinc/raven/wiki/presentations/2018_10_10_PAVICS-hydro-kick-off-meeting_Julie-Mai.pdf" download="2018_10_10_PAVICS-hydro-kick-off-meeting_Julie-Mai.pdf">here (pdf)</a>.
 
+Raven source code (rev 156): Download (<a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/Raven_rev156.zip" download="Raven_rev156.zip">.zip</a>)<br>
+Ostrich source code (v 2017-12-19 incl. progress file in JSON format): Download (.zip)
+
 ## Overview of template setups for RAVEN and OSTRICH
 
 Program        | Model            | Catchment    | Performance<br>NSE | Description | Setup<br>(.zip)
@@ -76,7 +79,7 @@ Please be aware that you might need to replace the OSTRICH and RAVEN executables
 
 ## Example setups for MOHYSE
 
-MOHYSE support was recently added to Raven and fully operational since Raven's SVN rev #153 (<a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/Raven_rev153.zip" download="Raven_rev153.zip">.zip</a>). MOHYSE is fully emulated in Raven besides the support of negative AET/ soil moisture. This leads to minor differences between the MATLAB implementation received from Richard Arsenault and the Raven version.
+MOHYSE support was recently added to Raven and fully operational since Raven's SVN rev #156 (<a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/Raven_rev156.zip" download="Raven_rev156.zip">.zip</a>). MOHYSE is fully emulated in Raven besides the support of negative AET/ soil moisture. This leads to minor differences between the MATLAB implementation received from Richard Arsenault and the Raven version.
 
 The **MATLAB** example setup can be downloaded <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-mohyse-salmon.zip" download="matlab-mohyse-salmon.zip">here</a>. It yields an NSE of 0.3980. You can run it in MATLAB using:
 ```
