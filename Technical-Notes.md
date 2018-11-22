@@ -224,13 +224,18 @@ The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki
 
 The ???? parameters of the HBV-EC model are incorporated in the RAVEN model at the following places:
 
-Name           | Example<br>Value | File   | Block                  | Parameter
-:------------- | ---------------: | :----  | :--------------------- | :-------------------------------------
-HBV_PARA_01    |   ???            | rvp    | ???                    | ???
-HBV_PARA_02    |   ???            | rvp    | ???                    | ???
-HBV_PARA_03    |   ???            | rvp    | ???                    | ???
-HBV_PARA_04    |   ???            | rvp    | ???                    | ???
-HBV_PARA_05    |   ???            | rvp    | ???                    | ???
+Name         | Example<br>Value | File   | Block                  | Parameter
+:----------- | ---------------: | :----  | :--------------------- | :-------------------------------------
+HBV_PARA_01  | 1.0000           | rvp    | :GlobalParameter       |   :RainSnowTransition (1st value)
+HBV_PARA_02  | 3.7600           | rvp    | :LandUseParameterList  |   MELT_FACTOR
+HBV_PARA_03  | 2.0000           | rvp    | :LandUseParameterList  |   REFREEZE_FACTOR
+HBV_PARA_04  | 0.0500           | rvp    | :GlobalParameter       |   :IrreducibleSnowSaturation
+HBV_PARA_05  | 0.2000           | rvp    | :SoilParameterList     |   POROSITY [DEFAULT]
+HBV_PARA_06  | 0.7000           | rvp    | :SoilParameterList     |   FIELD_CAPACITY [DEFAULT]
+HBV_PARA_07  | 1.0000           | rvp    | :SoilParameterList     |   HBV_BETA [DEFAULT]
+HBV_PARA_08  | 5.0000           | rvp    | :SoilParameterList     |   MAX_PERC_RATE [FAST_RES]
+HBV_PARA_09  | 0.2000           | rvp    | :SoilParameterList     |   BASEFLOW_COEFF [FAST_RES]
+HBV_PARA_10  | 0.0500           | rvp    | :SoilParameterList     |   BASEFLOW_COEFF [SLOW_RES]
 
 You can run this setup the using:
 ```
