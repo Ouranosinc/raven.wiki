@@ -236,6 +236,16 @@ HBV_PARA_07  | 1.0000           | rvp    | :SoilParameterList     |   HBV_BETA [
 HBV_PARA_08  | 5.0000           | rvp    | :SoilParameterList     |   MAX_PERC_RATE [FAST_RES]
 HBV_PARA_09  | 0.2000           | rvp    | :SoilParameterList     |   BASEFLOW_COEFF [FAST_RES]
 HBV_PARA_10  | 0.0500           | rvp    | :SoilParameterList     |   BASEFLOW_COEFF [SLOW_RES]
+HBV_PARA_11  | 0.8000           | rvh    | :SubBasinProperties    |   TIME_CONC
+"            | "                | rvh    | :SubBasinProperties    |   TIME_TO_PEAK = HBV_PARA_10 / 2 = 0.4<sup>1)</sup>
+HBV_PARA_12  | 0.1000           | rvp    | :GlobalParameter       |   PRECIP_LAPSE
+HBV_PARA_13  | 4.0000           | rvp    | :GlobalParameter       |   :AdiabaticLapseRate
+HBV_PARA_14  | 0.0000           | rvp    | :SoilParameterList     |   SAT_WILT [DEFAULT]
+HBV_PARA_15  | 0.5000           | rvp    | :SoilParameterList     |   BASEFLOW_N [FAST_RES] = 1 + HBV_PARA_15 = 1.5<sup>1)</sup>
+HBV_PARA_16  | 0.0000           | rvp    | :SoilParameterList     |   MAX_CAP_RISE_RATE [DEFAULT]
+HBV_PARA_17  | 1.0000           | rvp    | :SoilProfiles          |   thickness (TOPSOIL) (must be in [m] not [mm])
+HBV_PARA_18  | 1.0000           | rvp    | :LandUseParameterList  |   HBV_MELT_FOR_CORR
+HBV_PARA_19  | 0.1000           | rvp    | :LandUseParameterList  |   GLAC_STORAGE_COEFF
 
 You can run this setup the using:
 ```
