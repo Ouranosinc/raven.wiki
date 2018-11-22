@@ -236,7 +236,7 @@ HBV_PARA_07  | 1.0000           |  0.0  |   7.0  |   rvp    | :SoilParameterList
 HBV_PARA_08  | 5.0000           |  0.0  | 100.0  |   rvp    | :SoilParameterList     |   MAX_PERC_RATE  [FAST_RES]
 HBV_PARA_09  | 0.2000           |  0.01 |   1.0  |   rvp    | :SoilParameterList     |   BASEFLOW_COEFF [FAST_RES]
 HBV_PARA_10  | 0.0500           |  0.05 |   0.1  |   rvp    | :SoilParameterList     |   BASEFLOW_COEFF [SLOW_RES]
-HBV_PARA_11  | 0.8000           |  1.0  |   6.0  |   rvh    | :SubBasinProperties    |   TIME_CONC
+HBV_PARA_11  | 0.8000           |  0.01 |   6.0  |   rvh    | :SubBasinProperties    |   TIME_CONC
 "            | "                |  "    |   "    |   rvh    | :SubBasinProperties    |   TIME_TO_PEAK = HBV_PARA_10 / 2 = 0.4<sup>1)</sup>
 HBV_PARA_12  | 0.1000           |  0.0  |   5.0  |   rvp    | :GlobalParameter       |   PRECIP_LAPSE
 HBV_PARA_13  | 4.0000           |  0.0  |   5.0  |   rvp    | :GlobalParameter       |   :AdiabaticLapseRate
