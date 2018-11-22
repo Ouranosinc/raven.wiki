@@ -247,6 +247,8 @@ HBV_PARA_17  | 1.0000           | rvp    | :SoilProfiles          |   thickness 
 HBV_PARA_18  | 1.0000           | rvp    | :LandUseParameterList  |   HBV_MELT_FOR_CORR
 HBV_PARA_19  | 0.1000           | rvp    | :LandUseParameterList  |   GLAC_STORAGE_COEFF
 
+<sup>1)</sup> This parameter needs to be implemented as _tied parameter_ for calibration (see `ostIn.txt` in Ostrich template setup).
+
 You can run this setup the using:
 ```
    $ ./Raven_rev153_MacOS.exe raven-hbv-salmon -o output/
