@@ -250,6 +250,8 @@ HBV_PARA_16  | 0.0000           |  0.0  |  30.0  |   rvp    | :SoilParameterList
 HBV_PARA_17  | 1.0000           |  0.01 |   3.0  |   rvp    | :SoilProfiles          |   thickness (TOPSOIL) (must be in [m] not [mm])
 HBV_PARA_18  | 1.0000           |  0.0  |   2.0  |   rvp    | :LandUseParameterList  |   HBV_MELT_FOR_CORR
 HBV_PARA_19  | 0.1000           |  0.05 |   1.0  |   rvp    | :LandUseParameterList  |   GLAC_STORAGE_COEFF
+HBV_PARA_20  | 1.15885          |  0.8  |   1.2  |   rvt    | :Gauge                 |   :RainCorrection
+HBV_PARA_21  | 1.04283          |  0.8  |   1.5  |   rvt    | :Gauge                 |   :SnowCorrection
 
 <sup>1)</sup> This parameter needs to be implemented as _tied parameter_ for calibration (see `ostIn.txt` in Ostrich template setup).
 
