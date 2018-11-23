@@ -22,11 +22,11 @@ MATLAB         | MOHYSE           | Salmon River | 0.3980             | [Link](h
 RAVEN          | MOHYSE           | Salmon River | 0.3911             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-mohyse-salmon.zip" download="raven-mohyse-salmon.zip">Download</a>
 OSTRICH        | MOHYSE           | Salmon River | 0.6583             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-mohyse-salmon.zip" download="ostrich-mohyse-salmon.zip">Download</a>
 MATLAB         | HMETS            | Salmon River | 0.6434             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-hmets-salmon.zip" download="matlab-hmets-salmon.zip">Download</a>
-RAVEN          | HMETS            | Salmon River | 0.6369            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hmets-salmon.zip" download="raven-hmets-salmon.zip">Download</a>
+RAVEN          | HMETS            | Salmon River | 0.6360            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hmets-salmon.zip" download="raven-hmets-salmon.zip">Download</a>
 OSTRICH        | HMETS            | Salmon River | 0.6350            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)     | <a href="https://github.com/Ouranosinc/raven/wiki/ostrich-template-setups/ostrich-hmets-salmon.zip" download="ostrich-hmets-salmon.zip">Download</a>
 MATLAB         | HBV-EC           | Salmon River | n/a                | n/a         | n/a
-RAVEN          | HBV-EC           | Salmon River | -0.8093            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-environment-canadas-version-of-hbv)     | Download
-OSTRICH        | HBV-EC           | Salmon River | ???                | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-environment-canadas-version-of-hbv)     | Download
+RAVEN          | HBV-EC           | Salmon River | 0.5858             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-environment-canadas-version-of-hbv)     | Download
+OSTRICH        | HBV-EC           | Salmon River | 0.6035             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-environment-canadas-version-of-hbv)     | Download
 
 ## Example setups for GR4J with Cema Neige
 
@@ -211,7 +211,7 @@ HBV-EC support is incorporated in every major Raven version, for example, versio
 
 The example setup used throughout all templates is the Salmon River near Prince George (gauge #08KC001). The data have been shared by Richard Arsenault. 
 
-The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hbv-salmon.zip" download="raven-hbv-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of -0.8093. 
+The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hbv-salmon.zip" download="raven-hbv-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of 0.5858. 
 
 <figure>
     <p align="center">
@@ -226,30 +226,32 @@ The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki
 
 ***
 
-The ???? parameters of the HBV-EC model are incorporated in the RAVEN model at the following places:
+The 21 parameters of the HBV-EC model are incorporated in the RAVEN model at the following places:
 
 Name         | Example<br>Value | Lower<br>Bound | Upper<br>Bound | File   | Block                  | Parameter
 :----------- | ---------------: | -------------: | -------------: | :----  | :--------------------- | :-------------------------------------
-HBV_PARA_01  | 1.0000           | -3.0  |   3.0  |   rvp    | :GlobalParameter       |   :RainSnowTransition (1st value)
-HBV_PARA_02  | 3.7600           |  0.0  |   8.0  |   rvp    | :LandUseParameterList  |   MELT_FACTOR
-HBV_PARA_03  | 2.0000           |  0.0  |   8.0  |   rvp    | :LandUseParameterList  |   REFREEZE_FACTOR
-HBV_PARA_04  | 0.0500           |  0.0  |   0.1  |   rvp    | :GlobalParameter       |   :IrreducibleSnowSaturation
-HBV_PARA_05  | 0.2000           |  0.0  |   1.0  |   rvp    | :SoilParameterList     |   POROSITY       [DEFAULT]
-HBV_PARA_06  | 0.7000           |  0.3  |   1.0  |   rvp    | :SoilParameterList     |   FIELD_CAPACITY [DEFAULT]
-HBV_PARA_07  | 1.0000           |  0.0  |   7.0  |   rvp    | :SoilParameterList     |   HBV_BETA       [DEFAULT]
-HBV_PARA_08  | 5.0000           |  0.0  | 100.0  |   rvp    | :SoilParameterList     |   MAX_PERC_RATE  [FAST_RES]
-HBV_PARA_09  | 0.2000           |  0.01 |   1.0  |   rvp    | :SoilParameterList     |   BASEFLOW_COEFF [FAST_RES]
-HBV_PARA_10  | 0.0500           |  0.05 |   0.1  |   rvp    | :SoilParameterList     |   BASEFLOW_COEFF [SLOW_RES]
-HBV_PARA_11  | 0.8000           |  0.01 |   6.0  |   rvh    | :SubBasinProperties    |   TIME_CONC
-"            | "                |  "    |   "    |   rvh    | :SubBasinProperties    |   TIME_TO_PEAK = HBV_PARA_10 / 2 = 0.4<sup>1)</sup>
-HBV_PARA_12  | 0.1000           |  0.0  |   5.0  |   rvp    | :GlobalParameter       |   PRECIP_LAPSE
-HBV_PARA_13  | 4.0000           |  0.0  |   5.0  |   rvp    | :GlobalParameter       |   :AdiabaticLapseRate
-HBV_PARA_14  | 0.0000           |  0.0  |   0.2  |   rvp    | :SoilParameterList     |   SAT_WILT [DEFAULT]
-HBV_PARA_15  | 0.5000           |  0.0  |   1.0  |   rvp    | :SoilParameterList     |   BASEFLOW_N [FAST_RES] = 1 + HBV_PARA_15 = 1.5<sup>1)</sup>
-HBV_PARA_16  | 0.0000           |  0.0  |  30.0  |   rvp    | :SoilParameterList     |   MAX_CAP_RISE_RATE [DEFAULT]
-HBV_PARA_17  | 1.0000           |  0.01 |   3.0  |   rvp    | :SoilProfiles          |   thickness (TOPSOIL) (must be in [m] not [mm])
-HBV_PARA_18  | 1.0000           |  0.0  |   2.0  |   rvp    | :LandUseParameterList  |   HBV_MELT_FOR_CORR
-HBV_PARA_19  | 0.1000           |  0.05 |   1.0  |   rvp    | :LandUseParameterList  |   GLAC_STORAGE_COEFF
+HBV_PARA_01  | 0.05984519       | -3.0  |   3.0  |   rvp    | :GlobalParameter       |   :RainSnowTransition (1st value)
+HBV_PARA_02  | 4.072232         |  0.0  |   8.0  |   rvp    | :LandUseParameterList  |   MELT_FACTOR
+HBV_PARA_03  | 2.001574        |  0.0  |   8.0  |   rvp    | :LandUseParameterList  |   REFREEZE_FACTOR
+HBV_PARA_04  | 0.03473693       |  0.0  |   0.1  |   rvp    | :GlobalParameter       |   :IrreducibleSnowSaturation
+HBV_PARA_05  | 0.09985144       |  0.0  |   1.0  |   rvp    | :SoilParameterList     |   POROSITY       [DEFAULT]
+HBV_PARA_06  | 0.5060520        |  0.3  |   1.0  |   rvp    | :SoilParameterList     |   FIELD_CAPACITY [DEFAULT]
+HBV_PARA_07  | 3.438486         |  0.0  |   7.0  |   rvp    | :SoilParameterList     |   HBV_BETA       [DEFAULT]
+HBV_PARA_08  | 38.32455         |  0.0  | 100.0  |   rvp    | :SoilParameterList     |   MAX_PERC_RATE  [FAST_RES]
+HBV_PARA_09  | 0.4606565        |  0.01 |   1.0  |   rvp    | :SoilParameterList     |   BASEFLOW_COEFF [FAST_RES]
+HBV_PARA_10  | 0.06303738       |  0.05 |   0.1  |   rvp    | :SoilParameterList     |   BASEFLOW_COEFF [SLOW_RES]
+HBV_PARA_11  | 2.277781         |  0.01 |   6.0  |   rvh    | :SubBasinProperties    |   TIME_CONC
+"            | "                |  "    |   "    |   rvh    | :SubBasinProperties    |   TIME_TO_PEAK = HBV_PARA_10 / 2 = 1.138890<sup>1)</sup>
+HBV_PARA_12  | 4.873686         |  0.0  |   5.0  |   rvp    | :GlobalParameter       |   PRECIP_LAPSE
+HBV_PARA_13  | 0.5718813        |  0.0  |   5.0  |   rvp    | :GlobalParameter       |   :AdiabaticLapseRate
+HBV_PARA_14  | 0.04505643       |  0.0  |   0.2  |   rvp    | :SoilParameterList     |   SAT_WILT [DEFAULT]
+HBV_PARA_15  | 0.877607         |  0.0  |   1.0  |   rvp    | :SoilParameterList     |   BASEFLOW_N [FAST_RES] = 1 + HBV_PARA_15 = 1.877607<sup>1)</sup>
+HBV_PARA_16  | 18.94145         |  0.0  |  30.0  |   rvp    | :SoilParameterList     |   MAX_CAP_RISE_RATE [DEFAULT]
+HBV_PARA_17  | 2.036937         |  0.01 |   3.0  |   rvp    | :SoilProfiles          |   thickness (TOPSOIL) (must be in [m] not [mm])
+HBV_PARA_18  | 0.4452843        |  0.0  |   2.0  |   rvp    | :LandUseParameterList  |   HBV_MELT_FOR_CORR
+HBV_PARA_19  | 0.6771759        |  0.05 |   1.0  |   rvp    | :LandUseParameterList  |   GLAC_STORAGE_COEFF
+HBV_PARA_20  | 1.141608         |  0.8  |   1.2  |   rvt    | :Gauge                 |   :RainCorrection
+HBV_PARA_21  | 1.024278         |  0.8  |   1.5  |   rvt    | :Gauge                 |   :SnowCorrection
 
 <sup>1)</sup> This parameter needs to be implemented as _tied parameter_ for calibration (see `ostIn.txt` in Ostrich template setup).
 
@@ -258,7 +260,7 @@ You can run this setup the using:
    $ ./Raven_rev153_MacOS.exe raven-hbv-salmon -o output/
 ```
 
-The example **OSTRICH** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-hbv-salmon.zip" download="ostrich-hbv-salmon.zip">here</a>. It has a fixed random number seed, uses DDS with a budget of 50 function evaluations. The final best parameter set yields an NSE of ???.
+The example **OSTRICH** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-hbv-salmon.zip" download="ostrich-hbv-salmon.zip">here</a>. It has a fixed random number seed, uses DDS with a budget of 50 function evaluations. The final best parameter set yields an NSE of 0.6035.
 
 You can run this setup the using:
 ```
