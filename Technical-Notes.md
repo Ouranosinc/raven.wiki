@@ -159,35 +159,36 @@ The example setup used throughout all templates is the Salmon River near Prince 
 
 The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hmets-salmon.zip" download="raven-hmets-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of 0.6369 (compared to 0.6434 from MATLAB). The 21 parameters of the HMETS model are incorporated in the RAVEN model at the following places:
 
-Name           | Example<br>Value | File   | Block                  | Parameter
-:------------- | ---------------: | :----  | :--------------------- | :-------------------------------------
-HMETS_PARA_1   |    9.5019        | rvp    | :LandUseParameterList  | GAMMA_SHAPE
-HMETS_PARA_2   |    0.2774        | rvp    | :LandUseParameterList  | GAMMA_SCALE
-HMETS_PARA_3   |    6.3942        | rvp    | :LandUseParameterList  | GAMMA_SHAPE2
-HMETS_PARA_4   |    0.6884        | rvp    | :LandUseParameterList  | GAMMA_SCALE2
-HMETS_PARA_5   |    1.2875        | rvp    | :LandUseParameterList  | MIN_MELT_FACTOR
-HMETS_PARA_6   |    5.4134        | rvp    | :LandUseParameterList  | MAX_MELT_FACTOR = HMETS_PARA_5 + HMETS_PARA_6 = 6.7009<sup>1)</sup>
-HMETS_PARA_7   |    2.3641        | rvp    | :LandUseParameterList  | DD_MELT_TEMP
-HMETS_PARA_8   |    0.0973        | rvp    | :LandUseParameterList  | DD_AGGRADATION
-HMETS_PARA_9   |    0.0464        | rvp    | :GlobalParameter       | SNOW_SWI_MIN
-HMETS_PARA_10  |    0.1998        | rvp    | :GlobalParameter       | SNOW_SWI_MAX = HMETS_PARA_9 + HMETS_PARA_10 = 0.2462<sup>1)</sup>
-HMETS_PARA_11  |    0.0222        | rvp    | :GlobalParameter       | SWI_REDUCT_COEFF
-HMETS_PARA_12  |   -1.0919        | rvp    | :LandUseParameterList  | DD_REFREEZE_TEMP
-HMETS_PARA_13  |    2.6851        | rvp    | :LandUseParameterList  | REFREEZE_FACTOR
-HMETS_PARA_14  |    0.3740        | rvp    | :LandUseParameterList  | REFREEZE_EXP
-HMETS_PARA_15  |    1.0000        | rvp    | :SoilParameterList     | PET_CORRECTION (1st layer)
-HMETS_PARA_16  |    0.4739        | rvp    | :LandUseParameterList  | HMETS_RUNOFF_COEFF
-HMETS_PARA_17  |    0.0114        | rvp    | :SoilParameterList     | PERC_COEFF (1st layer)
-HMETS_PARA_18  |    0.0243        | rvp    | :SoilParameterList     | BASEFLOW_COEFF (1st layer)
-HMETS_PARA_19  |    0.0069        | rvp    | :SoilParameterList     | BASEFLOW_COEFF (2nd layer)
-HMETS_PARA_20  |  310.7211        | rvp    | :SoilProfiles          | thickness of 1st layer = 0.3107 [m] (not [mm]) 
-"              |  "               | rvc    | :UniformInitialConditions | SOIL[0] = HMETS_PARA_20 / 2.0 = 155.3 [mm]<sup>1)</sup> 
-"              |  "               | rvc    | :HRUStateVariableTable | SOIL[0] = HMETS_PARA_20 / 2.0 = 155.3 [mm]<sup>1)</sup>
-HMETS_PARA_21  |  916.1947        | rvp    | :SoilProfiles          | thickness of 2nd layer = 0.9162 [m] (not [mm]) 
-"              |  "               | rvc    | :UniformInitialConditions | SOIL[1] = HMETS_PARA_21 / 2.0 = 458.1 [mm]<sup>1)</sup> 
-"              |  "               | rvc    | :HRUStateVariableTable | SOIL[1] = HMETS_PARA_21 / 2.0 = 458.1 [mm]<sup>1)</sup>
+Name           | Alias<sup>1)</sup>   | Example<br>Value | Lower<br>Bound | Upper<br>Bound | File   | Block                  | Parameter
+:------------- | --------: | ---------------: | -------------: | -------------: | :----  | :--------------------- | :-------------------------------------
+HMETS_PARA_1   | alpha1        	     |    9.5019 |  0.3    | 20.0 | rvp | :LandUseParameterList     | GAMMA_SHAPE
+HMETS_PARA_2   | beta1         	     |    0.2774 |  0.01   |  5.0 | rvp | :LandUseParameterList     | GAMMA_SCALE
+HMETS_PARA_3   | alpha2        	     |    6.3942 |  0.5    | 13.0 | rvp | :LandUseParameterList     | GAMMA_SHAPE2
+HMETS_PARA_4   | beta2         	     |    0.6884 |  0.15   |  1.5 | rvp | :LandUseParameterList     | GAMMA_SCALE2
+HMETS_PARA_5   | ddf_min       	     |    1.2875 |  0.0    | 20.0 | rvp | :LandUseParameterList     | MIN_MELT_FACTOR
+HMETS_PARA_6   | ddf_plus      	     |    5.4134 |  0.0    | 20.0 | rvp | :LandUseParameterList     | MAX_MELT_FACTOR = HMETS_PARA_5 + HMETS_PARA_6 = 6.7009<sup>2)</sup>
+HMETS_PARA_7   | Tbm           	     |    2.3641 | -2.0    |  3.0 | rvp | :LandUseParameterList     | DD_MELT_TEMP
+HMETS_PARA_8   | Kcum          	     |    0.0973 |  0.01   |  0.2 | rvp | :LandUseParameterList     | DD_AGGRADATION
+HMETS_PARA_9   | fcmin         	     |    0.0464 |  0.0    |  0.1 | rvp | :GlobalParameter          | SNOW_SWI_MIN
+HMETS_PARA_10  | fcmin_plus    	     |    0.1998 |  0.01   |  0.3 | rvp | :GlobalParameter          | SNOW_SWI_MAX = HMETS_PARA_9 + HMETS_PARA_10 = 0.2462<sup>2)</sup>
+HMETS_PARA_11  | Ccum          	     |    0.0222 |  0.005  |  0.1 | rvp | :GlobalParameter          | SWI_REDUCT_COEFF
+HMETS_PARA_12  | Tbf           	     |   -1.0919 | -5.0    |  2.0 | rvp | :LandUseParameterList     | DD_REFREEZE_TEMP
+HMETS_PARA_13  | Kf            	     |    2.6851 |  0.0    |  5.0 | rvp | :LandUseParameterList     | REFREEZE_FACTOR
+HMETS_PARA_14  | exp_fe        	     |    0.3740 |  0.0    |  1.0 | rvp | :LandUseParameterList     | REFREEZE_EXP
+HMETS_PARA_15  | ET_efficiency 	     |    1.0000 |  0.0    |  3.0 | rvp | :SoilParameterList        | PET_CORRECTION (1st layer)
+HMETS_PARA_16  | coef_runoff         |    0.4739 |  0.0    |  1.0 | rvp | :LandUseParameterList     | HMETS_RUNOFF_COEFF
+HMETS_PARA_17  | coef_vadose2phreatic|    0.0114 |  0.00001|  0.02| rvp | :SoilParameterList        | PERC_COEFF (1st layer)
+HMETS_PARA_18  | coef_vadose         |    0.0243 |  0.0    |  0.1 | rvp | :SoilParameterList        | BASEFLOW_COEFF (1st layer)
+HMETS_PARA_19  | coef_phreatic       |    0.0069 |  0.00001|  0.01| rvp | :SoilParameterList        | BASEFLOW_COEFF (2nd layer)
+HMETS_PARA_20  | vadose_max_level    |  310.7211 |  0.0    |  0.5 | rvp | :SoilProfiles             | thickness of 1st layer = 0.3107 [m] (not [mm]) 
+"              | " 		     |  "        | " 	   | "    | rvc | :UniformInitialConditions | SOIL[0] = HMETS_PARA_20 / 2.0 = 155.3 [mm]<sup>2)</sup> 
+"              | " 		     |  "        | " 	   | "    | rvc | :HRUStateVariableTable    | SOIL[0] = HMETS_PARA_20 / 2.0 = 155.3 [mm]<sup>2)</sup>
+HMETS_PARA_21  | phreatic_max_level  |  916.1947 |  0.0    |  2.0 | rvp | :SoilProfiles             | thickness of 2nd layer = 0.9162 [m] (not [mm]) 
+"              | " 		     |  "        | " 	   |      | rvc | :UniformInitialConditions | SOIL[1] = HMETS_PARA_21 / 2.0 = 458.1 [mm]<sup>2)</sup> 
+"              | " 		     |  "        | " 	   |      | rvc | :HRUStateVariableTable    | SOIL[1] = HMETS_PARA_21 / 2.0 = 458.1 [mm]<sup>2)</sup>
 
-<sup>1)</sup> This parameter needs to be implemented as _tied parameter_ for calibration (see `ostIn.txt` in Ostrich template setup).
+<sup>1)</sup> Alias noted the parameter name in the original model code if parameter was named there. Please be aware that parameter names might have changed between different versions of the original code.
+<sup>2)</sup> This parameter needs to be implemented as _tied parameter_ for calibration (see `ostIn.txt` in Ostrich template setup).
 
 You can run this setup the using:
 ```
