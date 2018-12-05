@@ -180,12 +180,12 @@ HMETS_PARA_16  | coef_runoff         |    0.4739 |  0.0    |  1.0 | rvp | :LandU
 HMETS_PARA_17  | coef_vadose2phreatic|    0.0114 |  0.00001|  0.02| rvp | :SoilParameterList        | PERC_COEFF (1st layer)
 HMETS_PARA_18  | coef_vadose         |    0.0243 |  0.0    |  0.1 | rvp | :SoilParameterList        | BASEFLOW_COEFF (1st layer)
 HMETS_PARA_19  | coef_phreatic       |    0.0069 |  0.00001|  0.01| rvp | :SoilParameterList        | BASEFLOW_COEFF (2nd layer)
-HMETS_PARA_20  | vadose_max_level    |  310.7211 |  0.0    |  0.5 | rvp | :SoilProfiles             | thickness of 1st layer = 0.3107 [m] (not [mm]) 
-"              | " 		     |  "        | " 	   | "    | rvc | :UniformInitialConditions | SOIL[0] = HMETS_PARA_20 / 2.0 = 155.3 [mm]<sup>2)</sup> 
-"              | " 		     |  "        | " 	   | "    | rvc | :HRUStateVariableTable    | SOIL[0] = HMETS_PARA_20 / 2.0 = 155.3 [mm]<sup>2)</sup>
-HMETS_PARA_21  | phreatic_max_level  |  916.1947 |  0.0    |  2.0 | rvp | :SoilProfiles             | thickness of 2nd layer = 0.9162 [m] (not [mm]) 
-"              | " 		     |  "        | " 	   |      | rvc | :UniformInitialConditions | SOIL[1] = HMETS_PARA_21 / 2.0 = 458.1 [mm]<sup>2)</sup> 
-"              | " 		     |  "        | " 	   |      | rvc | :HRUStateVariableTable    | SOIL[1] = HMETS_PARA_21 / 2.0 = 458.1 [mm]<sup>2)</sup>
+HMETS_PARA_20  | vadose_max_level    |  0.3107211 |  0.0    |  0.5 | rvp | :SoilProfiles             | thickness of 1st layer = 0.3107 [m] (not [mm]) 
+"              | " 		     |  "        | " 	   | "    | rvc | :UniformInitialConditions | SOIL[0] = HMETS_PARA_20 * 1000.0 / 2.0 = 155.3 [mm]<sup>2)</sup> 
+"              | " 		     |  "        | " 	   | "    | rvc | :HRUStateVariableTable    | SOIL[0] = HMETS_PARA_20 * 1000.0 / 2.0 = 155.3 [mm]<sup>2)</sup>
+HMETS_PARA_21  | phreatic_max_level  |  0.9161947 |  0.0    |  2.0 | rvp | :SoilProfiles             | thickness of 2nd layer = 0.9162 [m] (not [mm]) 
+"              | " 		     |  "        | " 	   |      | rvc | :UniformInitialConditions | SOIL[1] = HMETS_PARA_21 * 1000.0 / 2.0 = 458.1 [mm]<sup>2)</sup> 
+"              | " 		     |  "        | " 	   |      | rvc | :HRUStateVariableTable    | SOIL[1] = HMETS_PARA_21 * 1000.0 / 2.0 = 458.1 [mm]<sup>2)</sup>
 
 <sup>1)</sup> Alias noted the parameter name in the original model code if parameter was named there. Please be aware that parameter names might have changed between different versions of the original code.
 <sup>2)</sup> This parameter needs to be implemented as _tied parameter_ for calibration (see `ostIn.txt` in Ostrich template setup).
