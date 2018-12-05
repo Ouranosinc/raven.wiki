@@ -104,20 +104,21 @@ The example setup used throughout all templates is the Salmon River near Prince 
 
 The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-mohyse-salmon.zip" download="raven-mohyse-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of 0.3911 (compared to 0.3980 from MATLAB). The ten parameters of the MOHYSE model are incorporated in the RAVEN model at the following places:
 
-Name           | Example<br>Value | File   | Block                  | Parameter
-:------------- | ---------------: | :----  | :--------------------- | :-------------------------------------
-MOHYSE_PARA_1  | 1.0000           | rvp    | :GlobalParameter       |   MOHYSE_PET_COEFF
-MOHYSE_PARA_2  | 0.0468           | rvp    | :LandUseParameterList  |   AET_COEFF
-MOHYSE_PARA_3  | 4.2952           | rvp    | :LandUseParameterList  |   MELT_FACTOR
-MOHYSE_PARA_4  | 2.6580           | rvp    | :LandUseParameterList  |   DD_MELT_TEMP
-MOHYSE_PARA_5  | 0.4038           | rvp    | :SoilProfiles          |   thickness      (TOPSOIL) (must be in [m] not [mm])
-MOHYSE_PARA_6  | 0.0621           | rvp    | :SoilParameterList     |   PERC_COEFF     (TOPSOIL)
-MOHYSE_PARA_7  | 0.0273           | rvp    | :SoilParameterList     |   BASEFLOW_COEFF (TOPSOIL)
-MOHYSE_PARA_8  | 0.0453           | rvp    | :SoilParameterList     |   BASEFLOW_COEFF (GWSOIL)
-MOHYSE_PARA_9  | 0.9039           | rvh    | :SubBasinProperties    |   GAMMA_SHAPE
-MOHYSE_PARA_10 | 5.6167           | rvh    | :SubBasinProperties    |   GAMMA_SCALE = 1.0 / MOHYSE_PARA_10 = 0.178<sup>1)</sup>
+Name           | Alias<sup>1)</sup>  |  Example<br>Value | Lower<br>Bound | Upper<br>Bound |  File   | Block  | Parameter
+:------------- | :----- | ---------------: | -------------: | -------------: | :----  | :-------------------  | :--------
+MOHYSE_PARA_1  | para(1)  | 1.0000 |   0.01 |   20.0 | rvp | :GlobalParameter       | MOHYSE_PET_COEFF
+MOHYSE_PARA_2  | para(2)  | 0.0468 |   0.01 |    1.0 | rvp | :LandUseParameterList  | AET_COEFF
+MOHYSE_PARA_3  | para(3)  | 4.2952 |   0.01 |   20.0 | rvp | :LandUseParameterList  | MELT_FACTOR
+MOHYSE_PARA_4  | para(4)  | 2.6580 |  -5.00 |    5.0 | rvp | :LandUseParameterList  | DD_MELT_TEMP
+MOHYSE_PARA_5  | para(5)  | 0.4038 |   0.01 |    0.5 | rvp | :SoilProfiles          | thickness      (TOPSOIL) (must be in [m] not [mm])
+MOHYSE_PARA_6  | para(6)  | 0.0621 |   0.01 |    1.0 | rvp | :SoilParameterList     | PERC_COEFF     (TOPSOIL)
+MOHYSE_PARA_7  | para(7)  | 0.0273 |   0.01 |    1.0 | rvp | :SoilParameterList     | BASEFLOW_COEFF (TOPSOIL)
+MOHYSE_PARA_8  | para(8)  | 0.0453 |   0.01 |    1.0 | rvp | :SoilParameterList     | BASEFLOW_COEFF (GWSOIL)
+MOHYSE_PARA_9  | para(9)  | 0.9039 |   0.01 |   15.0 | rvh | :SubBasinProperties    | GAMMA_SHAPE
+MOHYSE_PARA_10 | para(10) | 5.6167 |   0.01 |   15.0 | rvh | :SubBasinProperties    | GAMMA_SCALE = 1.0 / MOHYSE_PARA_10 = 0.178<sup>2)</sup>
 
-<sup>1)</sup> This parameter needs to be implemented as _tied parameter_ for calibration (see `ostIn.txt` in Ostrich template setup).
+<sup>1)</sup> Alias noted the parameter name in the original model code if parameter was named there. Please be aware that parameter names might have changed between different versions of the original code.
+<sup>2)</sup> This parameter needs to be implemented as _tied parameter_ for calibration (see `ostIn.txt` in Ostrich template setup).
 
 You can run this setup the using:
 ```
