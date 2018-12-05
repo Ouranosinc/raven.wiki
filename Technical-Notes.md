@@ -51,18 +51,19 @@ The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki
 
 The six parameters of the GR4J and CemaNeige model are incorporated in the RAVEN model at the following places:
 
-Name           | Example<br>Value | File   | Block                  | Parameter
-:------------- | ---------------: | :----  | :--------------------- | :-------------------------------------
-GR4J_X1        |   0.696          | rvp    | :SoilProfiles          | thickness of first soil layer (SOIL_PROD)
-"              |  "               | rvc    | :UniformInitialConditions | SOIL[0] = GR4J_X1 / 2.0 = 348 [mm]<sup>1)</sup> 
-"              |  "               | rvc    | :HRUStateVariableTable | SOIL[0] = GR4J_X1 / 2.0 = 348 [mm]<sup>1)</sup>
-GR4J_X2        |   0.700          | rvp    | :SoilParameterList     | parameter GR4J_X2 
-GR4J_X3        |  19.700          | rvp    | :SoilParameterList     | parameter GR4J_X3 
-GR4J_X4        |   2.090          | rvp    | :LandUseParameterList  | parameter GR4J_X4
-CEMANEIGE_X1   | 123.300          | rvp    | :GlobalParameter       | :AvgAnnualSnow
-CEMANEIGE_X2   |   0.250          | rvp    | :GlobalParameter       | :AirSnowCoeff = 1.0 - CEMANEIGE_X2 = 1.0 - 0.25<sup>1)</sup>
+Name           | Alias<sup>1)</sup>  |  Example<br>Value | Lower<br>Bound | Upper<br>Bound | File   | Block | Parameter
+:------------- | :----- | ---------------: | -------------: | -------------: | :----  | :--------------------- | :-------------------------------------
+GR4J_X1        | X1 - PROD |   0.696 |   0.01 |   2.5 | rvp | :SoilProfiles             | thickness of first soil layer (SOIL_PROD)
+"              | "         |  "      | "      | "     | rvc | :UniformInitialConditions | SOIL[0] = GR4J_X1 / 2.0 = 348 [mm]<sup>2)</sup> 
+"              | "         |  "      | "      | "     | rvc | :HRUStateVariableTable    | SOIL[0] = GR4J_X1 / 2.0 = 348 [mm]<sup>2)</sup>
+GR4J_X2        | X2 - CES  |   0.700 | -15.0  |  10.0 | rvp | :SoilParameterList        | parameter GR4J_X2 
+GR4J_X3        | X3 - ROUT |  19.700 |  10.0  | 700.0 | rvp | :SoilParameterList        | parameter GR4J_X3 
+GR4J_X4        | X4 - TB   |   2.090 |   0.0  |   7.0 | rvp | :LandUseParameterList     | parameter GR4J_X4
+CEMANEIGE_X1   | Kf        | 123.300 |   1.0  |  30.0 | rvp | :GlobalParameter          | :AvgAnnualSnow
+CEMANEIGE_X2   | CTG       |   0.250 |   0.0  |   1.0 | rvp | :GlobalParameter          | :AirSnowCoeff = 1.0 - CEMANEIGE_X2 = 1.0 - 0.25<sup>2)</sup>
 
-<sup>1)</sup> This parameter needs to be implemented as _tied parameter_ for calibration (see `ostIn.txt` in Ostrich template setup).
+<sup>1)</sup> Alias noted the parameter name in the original model code if parameter was named there. Please be aware that parameter names might have changed between different versions of the original code.
+<sup>2)</sup> This parameter needs to be implemented as _tied parameter_ for calibration (see `ostIn.txt` in Ostrich template setup).
 
 You can run this setup the using:
 ```
