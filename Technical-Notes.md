@@ -228,32 +228,33 @@ The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki
 
 The 21 parameters of the HBV-EC model are incorporated in the RAVEN model at the following places:
 
-Name         | Example<br>Value | Lower<br>Bound | Upper<br>Bound | File   | Block                  | Parameter
-:----------- | ---------------: | -------------: | -------------: | :----  | :--------------------- | :-------------------------------------
-HBV_PARA_01  | 0.05984519       | -3.0  |   3.0  |   rvp    | :GlobalParameter       |   :RainSnowTransition (1st value)
-HBV_PARA_02  | 4.072232         |  0.0  |   8.0  |   rvp    | :LandUseParameterList  |   MELT_FACTOR
-HBV_PARA_03  | 2.001574        |  0.0  |   8.0  |   rvp    | :LandUseParameterList  |   REFREEZE_FACTOR
-HBV_PARA_04  | 0.03473693       |  0.0  |   0.1  |   rvp    | :GlobalParameter       |   :IrreducibleSnowSaturation
-HBV_PARA_05  | 0.09985144       |  0.0  |   1.0  |   rvp    | :SoilParameterList     |   POROSITY       [DEFAULT]
-HBV_PARA_06  | 0.5060520        |  0.3  |   1.0  |   rvp    | :SoilParameterList     |   FIELD_CAPACITY [DEFAULT]
-HBV_PARA_07  | 3.438486         |  0.0  |   7.0  |   rvp    | :SoilParameterList     |   HBV_BETA       [DEFAULT]
-HBV_PARA_08  | 38.32455         |  0.0  | 100.0  |   rvp    | :SoilParameterList     |   MAX_PERC_RATE  [FAST_RES]
-HBV_PARA_09  | 0.4606565        |  0.01 |   1.0  |   rvp    | :SoilParameterList     |   BASEFLOW_COEFF [FAST_RES]
-HBV_PARA_10  | 0.06303738       |  0.05 |   0.1  |   rvp    | :SoilParameterList     |   BASEFLOW_COEFF [SLOW_RES]
-HBV_PARA_11  | 2.277781         |  0.01 |   6.0  |   rvh    | :SubBasinProperties    |   TIME_CONC
-"            | "                |  "    |   "    |   rvh    | :SubBasinProperties    |   TIME_TO_PEAK = HBV_PARA_10 / 2 = 1.138890<sup>1)</sup>
-HBV_PARA_12  | 4.873686         |  0.0  |   5.0  |   rvp    | :GlobalParameter       |   PRECIP_LAPSE
-HBV_PARA_13  | 0.5718813        |  0.0  |   5.0  |   rvp    | :GlobalParameter       |   :AdiabaticLapseRate
-HBV_PARA_14  | 0.04505643       |  0.0  |   0.2  |   rvp    | :SoilParameterList     |   SAT_WILT [DEFAULT]
-HBV_PARA_15  | 0.877607         |  0.0  |   1.0  |   rvp    | :SoilParameterList     |   BASEFLOW_N [FAST_RES] = 1 + HBV_PARA_15 = 1.877607<sup>1)</sup>
-HBV_PARA_16  | 18.94145         |  0.0  |  30.0  |   rvp    | :SoilParameterList     |   MAX_CAP_RISE_RATE [DEFAULT]
-HBV_PARA_17  | 2.036937         |  0.01 |   3.0  |   rvp    | :SoilProfiles          |   thickness (TOPSOIL) (must be in [m] not [mm])
-HBV_PARA_18  | 0.4452843        |  0.0  |   2.0  |   rvp    | :LandUseParameterList  |   HBV_MELT_FOR_CORR
-HBV_PARA_19  | 0.6771759        |  0.05 |   1.0  |   rvp    | :LandUseParameterList  |   GLAC_STORAGE_COEFF
-HBV_PARA_20  | 1.141608         |  0.8  |   1.2  |   rvt    | :Gauge                 |   :RainCorrection
-HBV_PARA_21  | 1.024278         |  0.8  |   1.5  |   rvt    | :Gauge                 |   :SnowCorrection
+Name         | Alias<sup>1)</sup>  | Example<br>Value | Lower<br>Bound | Upper<br>Bound | File   | Block                  | Parameter
+:----------- | :----- | ---------------: | -------------: | -------------: | :----  | :--------------------- | :-------------------------------------
+HBV_PARA_01  | TT     | 0.05984519       | -3.0  |   3.0  |   rvp    | :GlobalParameter       | :RainSnowTransition (1st value)
+HBV_PARA_02  | CFMAX  | 4.072232         |  0.0  |   8.0  |   rvp    | :LandUseParameterList  | MELT_FACTOR
+HBV_PARA_03  | CFR    | 2.001574         |  0.0  |   8.0  |   rvp    | :LandUseParameterList  | REFREEZE_FACTOR
+HBV_PARA_04  | CWH    | 0.03473693       |  0.0  |   0.1  |   rvp    | :GlobalParameter       | :IrreducibleSnowSaturation
+HBV_PARA_05  | -      | 0.09985144       |  0.0  |   1.0  |   rvp    | :SoilParameterList     | POROSITY       [DEFAULT]
+HBV_PARA_06  | LP     | 0.5060520        |  0.3  |   1.0  |   rvp    | :SoilParameterList     | FIELD_CAPACITY [DEFAULT]
+HBV_PARA_07  | BETA   | 3.438486         |  0.0  |   7.0  |   rvp    | :SoilParameterList     | HBV_BETA       [DEFAULT]
+HBV_PARA_08  | PERC   | 38.32455         |  0.0  | 100.0  |   rvp    | :SoilParameterList     | MAX_PERC_RATE  [FAST_RES]
+HBV_PARA_09  | K1     | 0.4606565        |  0.01 |   1.0  |   rvp    | :SoilParameterList     | BASEFLOW_COEFF [FAST_RES]
+HBV_PARA_10  | K2     | 0.06303738       |  0.05 |   0.1  |   rvp    | :SoilParameterList     | BASEFLOW_COEFF [SLOW_RES]
+HBV_PARA_11  | MAXBAS | 2.277781         |  0.01 |   6.0  |   rvh    | :SubBasinProperties    | TIME_CONC
+"            | "      | "                |  "    |   "    |   rvh    | :SubBasinProperties    | TIME_TO_PEAK = HBV_PARA_10 / 2 = 1.138890<sup>2)</sup>
+HBV_PARA_12  | PCALT  | 4.873686         |  0.0  |   5.0  |   rvp    | :GlobalParameter       | PRECIP_LAPSE
+HBV_PARA_13  | TCALT  | 0.5718813        |  0.0  |   5.0  |   rvp    | :GlobalParameter       | :AdiabaticLapseRate
+HBV_PARA_14  | -      | 0.04505643       |  0.0  |   0.2  |   rvp    | :SoilParameterList     | SAT_WILT [DEFAULT]
+HBV_PARA_15  | ALPHA  | 0.877607         |  0.0  |   1.0  |   rvp    | :SoilParameterList     | BASEFLOW_N [FAST_RES] = 1 + HBV_PARA_15 = 1.877607<sup>2)</sup>
+HBV_PARA_16  | -      | 18.94145         |  0.0  |  30.0  |   rvp    | :SoilParameterList     | MAX_CAP_RISE_RATE [DEFAULT]
+HBV_PARA_17  | -      | 2.036937         |  0.01 |   3.0  |   rvp    | :SoilProfiles          | thickness (TOPSOIL) (must be in [m] not [mm])
+HBV_PARA_18  | -      | 0.4452843        |  0.0  |   2.0  |   rvp    | :LandUseParameterList  | HBV_MELT_FOR_CORR
+HBV_PARA_19  | -      | 0.6771759        |  0.05 |   1.0  |   rvp    | :LandUseParameterList  | GLAC_STORAGE_COEFF
+HBV_PARA_20  | RFCF   | 1.141608         |  0.8  |   1.2  |   rvt    | :Gauge                 | :RainCorrection
+HBV_PARA_21  | SFCF   | 1.024278         |  0.8  |   1.5  |   rvt    | :Gauge                 | :SnowCorrection
 
-<sup>1)</sup> This parameter needs to be implemented as _tied parameter_ for calibration (see `ostIn.txt` in Ostrich template setup).
+<sup>1)</sup> Alias noted the parameter name in the original model code if parameter was named there. Please be aware that parameter names might have changed between different versions of the original code.
+<sup>2)</sup> This parameter needs to be implemented as _tied parameter_ for calibration (see `ostIn.txt` in Ostrich template setup).
 
 You can run this setup the using:
 ```
