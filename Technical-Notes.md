@@ -160,7 +160,7 @@ The example setup used throughout all templates is the Salmon River near Prince 
 The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hmets-salmon.zip" download="raven-hmets-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of 0.6369 (compared to 0.6434 from MATLAB). The 21 parameters of the HMETS model are incorporated in the RAVEN model at the following places:
 
 Name           | Alias<sup>1)</sup>   | Example<br>Value | Lower<br>Bound | Upper<br>Bound | File   | Block                  | Parameter
-:------------- | --------: | ---------------: | -------------: | -------------: | :----  | :--------------------- | :-------------------------------------
+:------------- | :-------- | ---------------: | -------------: | -------------: | :----  | :--------------------- | :-------------------------------------
 HMETS_PARA_1   | alpha1        	     |    9.5019 |  0.3    | 20.0 | rvp | :LandUseParameterList     | GAMMA_SHAPE
 HMETS_PARA_2   | beta1         	     |    0.2774 |  0.01   |  5.0 | rvp | :LandUseParameterList     | GAMMA_SCALE
 HMETS_PARA_3   | alpha2        	     |    6.3942 |  0.5    | 13.0 | rvp | :LandUseParameterList     | GAMMA_SHAPE2
