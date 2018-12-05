@@ -16,7 +16,7 @@
 Program        | Model            | Catchment    | Performance<br>NSE | Description | Setup<br>(.zip)
 :------------- | :--------------- | :----------  | -----------------: | :---------- | :--------------
 MATLAB         | GR4J+CemaNeige   | Salmon River | n/a                | n/a         | n/a
-RAVEN          | GR4J+CemaNeige   | Salmon River | -0.7389            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-gr4j-with-cema-neige) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-salmon.zip" download="raven-gr4j-salmon.zip">Download</a>
+RAVEN          | GR4J+CemaNeige   | Salmon River | 0.5112             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-gr4j-with-cema-neige) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-salmon.zip" download="raven-gr4j-salmon.zip">Download</a>
 OSTRICH        | GR4J+CemaNeige   | Salmon River | 0.5780             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-gr4j-with-cema-neige) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-gr4j-salmon.zip" download="ostrich-gr4j-salmon.zip">Download</a>
 MATLAB         | MOHYSE           | Salmon River | 0.3980             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-mohyse-salmon.zip" download="matlab-mohyse-salmon.zip">Download</a>
 RAVEN          | MOHYSE           | Salmon River | 0.3911             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-mohyse-salmon.zip" download="raven-mohyse-salmon.zip">Download</a>
@@ -34,7 +34,7 @@ GR4J with Cema Neige support is incorporated in every major Raven version, for e
 
 The example setup used throughout all templates is the Salmon River near Prince George (gauge #08KC001). The data have been shared by Richard Arsenault. 
 
-The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-salmon.zip" download="raven-gr4j-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of -0.7389. 
+The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-gr4j-salmon.zip" download="raven-gr4j-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of 0.5112. 
 
 <figure>
     <p align="center">
@@ -53,14 +53,14 @@ The six parameters of the GR4J and CemaNeige model are incorporated in the RAVEN
 
 Name           | Alias<sup>1)</sup>  |  Example<br>Value | Lower<br>Bound | Upper<br>Bound | File   | Block | Parameter
 :------------- | :----- | ---------------: | -------------: | -------------: | :----  | :--------------------- | :-------------------------------------
-GR4J_X1        | X1 - PROD |   0.696 |   0.01 |   2.5 | rvp | :SoilProfiles             | thickness of first soil layer (SOIL_PROD)
+GR4J_X1        | X1 - PROD |   0.529 |   0.01 |   2.5 | rvp | :SoilProfiles             | thickness of first soil layer (SOIL_PROD)
 "              | "         |  "      | "      | "     | rvc | :UniformInitialConditions | SOIL[0] = GR4J_X1 / 2.0 = 348 [mm]<sup>2)</sup> 
 "              | "         |  "      | "      | "     | rvc | :HRUStateVariableTable    | SOIL[0] = GR4J_X1 / 2.0 = 348 [mm]<sup>2)</sup>
-GR4J_X2        | X2 - CES  |   0.700 | -15.0  |  10.0 | rvp | :SoilParameterList        | parameter GR4J_X2 
-GR4J_X3        | X3 - ROUT |  19.700 |  10.0  | 700.0 | rvp | :SoilParameterList        | parameter GR4J_X3 
-GR4J_X4        | X4 - TB   |   2.090 |   0.0  |   7.0 | rvp | :LandUseParameterList     | parameter GR4J_X4
-CEMANEIGE_X1   | Kf        | 123.300 |   1.0  |  30.0 | rvp | :GlobalParameter          | :AvgAnnualSnow
-CEMANEIGE_X2   | CTG       |   0.250 |   0.0  |   1.0 | rvp | :GlobalParameter          | :AirSnowCoeff = 1.0 - CEMANEIGE_X2 = 1.0 - 0.25<sup>2)</sup>
+GR4J_X2        | X2 - CES  |  -3.396 | -15.0  |  10.0 | rvp | :SoilParameterList        | parameter GR4J_X2 
+GR4J_X3        | X3 - ROUT |  407.29 |  10.0  | 700.0 | rvp | :SoilParameterList        | parameter GR4J_X3 
+GR4J_X4        | X4 - TB   |   1.072 |   0.0  |   7.0 | rvp | :LandUseParameterList     | parameter GR4J_X4
+CEMANEIGE_X1   | Kf        |  16.900 |   1.0  |  30.0 | rvp | :GlobalParameter          | :AvgAnnualSnow
+CEMANEIGE_X2   | CTG       |   0.053 |   0.0  |   1.0 | rvp | :GlobalParameter          | :AirSnowCoeff = 1.0 - CEMANEIGE_X2 = 1.0 - 0.25<sup>2)</sup>
 
 <sup>1)</sup> Alias noted the parameter name in the original model code if parameter was named there. Please be aware that parameter names might have changed between different versions of the original code.
 <sup>2)</sup> This parameter needs to be implemented as _tied parameter_ for calibration (see `ostIn.txt` in Ostrich template setup).
