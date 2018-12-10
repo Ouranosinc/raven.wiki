@@ -25,7 +25,7 @@ MATLAB         | HMETS            | Salmon River | 0.6434             | [Link](h
 RAVEN          | HMETS            | Salmon River | 0.6360            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hmets-salmon.zip" download="raven-hmets-salmon.zip">Download</a>
 OSTRICH        | HMETS            | Salmon River | 0.6350            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-hmets-salmon.zip" download="ostrich-hmets-salmon.zip">Download</a>
 MATLAB         | HBV-EC           | Salmon River | n/a                | n/a         | n/a
-RAVEN          | HBV-EC           | Salmon River | 0.5858             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-environment-canadas-version-of-hbv)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hbv-salmon.zip" download="raven-hbv-salmon.zip">Download</a>
+RAVEN          | HBV-EC           | Salmon River | 0.5917             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-environment-canadas-version-of-hbv)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hbv-salmon.zip" download="raven-hbv-salmon.zip">Download</a>
 OSTRICH        | HBV-EC           | Salmon River | 0.6035             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-environment-canadas-version-of-hbv)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-hbv-salmon.zip" download="ostrich-hbv-salmon.zip">Download</a>
 
 ## Example setups for GR4J with Cema Neige
@@ -214,7 +214,7 @@ HBV-EC support is incorporated in every major Raven version, for example, versio
 
 The example setup used throughout all templates is the Salmon River near Prince George (gauge #08KC001). The data have been shared by Richard Arsenault. 
 
-The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hbv-salmon.zip" download="raven-hbv-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of 0.5858. 
+The example **RAVEN** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hbv-salmon.zip" download="raven-hbv-salmon.zip">here</a>. It uses a random parameter set which yields an NSE of 0.5917. 
 
 <figure>
     <p align="center">
