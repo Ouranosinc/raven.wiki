@@ -20,7 +20,7 @@ RAVEN          | GR4J+CemaNeige   | Salmon River | 0.5112             | [Link](h
 OSTRICH        | GR4J+CemaNeige   | Salmon River | 0.5780             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-gr4j-with-cema-neige) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-gr4j-salmon.zip" download="ostrich-gr4j-salmon.zip">Download</a>
 MATLAB         | MOHYSE           | Salmon River | 0.3980             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-mohyse-salmon.zip" download="matlab-mohyse-salmon.zip">Download</a>
 RAVEN          | MOHYSE           | Salmon River | 0.3911             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-mohyse-salmon.zip" download="raven-mohyse-salmon.zip">Download</a>
-OSTRICH        | MOHYSE           | Salmon River | 0.6578             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-mohyse-salmon.zip" download="ostrich-mohyse-salmon.zip">Download</a>
+OSTRICH        | MOHYSE           | Salmon River | 0.3857             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-mohyse) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-mohyse-salmon.zip" download="ostrich-mohyse-salmon.zip">Download</a>
 MATLAB         | HMETS            | Salmon River | 0.6434             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets) | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/matlab-hmets-salmon.zip" download="matlab-hmets-salmon.zip">Download</a>
 RAVEN          | HMETS            | Salmon River | 0.6360            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hmets-salmon.zip" download="raven-hmets-salmon.zip">Download</a>
 OSTRICH        | HMETS            | Salmon River | 0.6350            | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-hmets)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-hmets-salmon.zip" download="ostrich-hmets-salmon.zip">Download</a>
@@ -126,7 +126,7 @@ You can run this setup the using:
    $ ./Raven_rev153_MacOS.exe raven-mohyse-salmon -o output/
 ```
 
-The example **OSTRICH** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-mohyse-salmon.zip" download="ostrich-mohyse-salmon.zip">here</a>. It has a fixed random number seed, uses DDS with a budget of 50 function evaluations. The final best parameter set yields an NSE of 0.6578.
+The example **OSTRICH** setup is <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-mohyse-salmon.zip" download="ostrich-mohyse-salmon.zip">here</a>. It has a fixed random number seed, uses DDS with a budget of 50 function evaluations. The final best parameter set yields an NSE of 0.3857.
 
 You can run this setup the using:
 ```
