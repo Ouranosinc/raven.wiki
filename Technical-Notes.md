@@ -6,6 +6,7 @@
 5. [Example setups for HBV-EC](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-environment-canadas-version-of-hbv)
 6. [Switch RAVEN I/O to NetCDF](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#switch-raven-io-to-netcdf)
 7. [Get access to Raven SVN](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#get-access-to-raven-svn)
+8. [Routing Toolbox](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#routing-toolbox)
 
 **Download** <a href="https://github.com/Ouranosinc/raven/wiki/presentations/2018_10_10_PAVICS-hydro-kick-off-meeting_Julie-Mai.pdf" download="2018_10_10_PAVICS-hydro-kick-off-meeting_Julie-Mai.pdf">(.pdf)</a> presentation introducing RAVEN and OSTRICH and points 1-4 and 6,7 above<br>
 **Download** (<a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/Raven-rev183.zip" download="Raven-rev183.zip">.zip</a>) RAVEN source code (rev 183)<br>
@@ -362,3 +363,84 @@ The Raven SVN is hosted by the Canadian Hydrological Model Stewardship (CHyMS) s
 If you have already a CHyMS account and you are only applying for access to the Raven SVN, you need to fill out <a href="https://github.com/ouranosinc/raven/wiki/misc/Example_RequestAccessToAnotherCHyMSProject.docx" download="Example_RequestAccessToAnotherCHyMSProject.docx">this document</a> and send it to <a href="mailto:alan.barton@nrc-cnrc.gc.ca">Alan Barton</a>.
 
 You may want to cc <a href="mailto:jrcraig@uwaterloo.ca">James Craig</a> on these emails such that he knows who has access to the Raven SVN.
+
+## Routing Toolbox
+
+Ming Han (ming.han@uwaterloo.ca) has developed a routing toolbox that derives the routing information including lakes based on HydroSHEDS and HydroLAKES. The process is:
+1. Ming needs WSC gauge ID and Latitude/Longitude of the gauge station
+2. Ming creates using the Python-based Routing toolbox (without ArcGIS functionality) to generate:
+   - Parts of RAVEN `*.rvh` file which contains sub-basin information channel profile ID, downstream basin ID, reach length, lake information and `*.rvp` file that contains channel profiles and channel profile parameters
+   - shape file containing all sub basins 
+3. PAVICS hydro would need to derive HRUs for each sub basin and add/modify `HRUs` block in `*.rvh` file
+4. PAVICS hydro would need to augment the `*.rvp` file that contains parameters for the channel profiles with ALL other model parameters required
+5. PAVICS hydro would need to create `*.rvi`, `*.rvt`, and `*.rvc` files
+
+Ming provides an example of outputs he created for the Salmon River example using the following information only:
+- Salmon River near Prince George 
+- WSC gauge # 08KC001
+- latitude 54.09639 deg N
+- longitude -122.67972 deg W
+
+He performed the following steps using the toolbox:
+
+### 1. Overview of the routing product with lakes. 
+Each catchment in the Pan-Canadian lake-river routing product includes following attributes: 
+
+| Name	        | Description 	                                            | Unit 
+:-------------  | :--------                                                 | :---------------
+| SubId	        | Subbasin ID	                                            | -    
+| DowSubId	| Downstream subbasin ID	                            | -
+| Area	        | Area of the catchment 	                            | m<sup>2</sup>
+| Rivlen	| The length of the river within catchment	            | m
+| RivSlope	| The river slope 	                                    | m/m
+| BasinSlope	| The averaged slope within catchment 	                    | m/m
+| BkfWidth	| The bankfull width 	                                    | m
+| BkfDepth	| The bankfull depth	                                    | m
+| IsLake	| -9999 catchment is not a lake catchment.                  | -
+| HyLakeId	| The HydroLAKES ID of the lake (from HydroLAKES)           | -
+| LakeVol	| The lake volume (from HydroLAKES)	                    | km<sup>3</sup>
+| LakeDepth	| The lake depth (from HydroLAKES)	                    | m
+| LakeArea	| The lake area (from HydroLAKES)	                    | km<sup>2</sup> 
+| Laketype	| The lake type (from HydroLAKES)	                    | -
+| IsObs	        | -9999 means no streamflow observations at subbasin outlet | -
+| MeanElev	| The mean elevation of the catchment 	                    | m
+| FloodP_n	| The flood plain manning's coefficient 	            | -
+| Q_Mean	| The annual averaged discharge 	                    | m<sup>3</sup>/s
+| Ch_n	        | The channel manning's coefficient	                    | -
+| INSIDE_X	| The longitude of the center of the catchment 	            | degree
+| INSIDE_Y	| The latitude of the center of the catchment  	            | degree
+| GaugeId	| The WSC Gauge Id	                                    | -
+
+### 2.  Obtain the "SubId" of the specific gauge 
+
+The `SubId` of the desired WSC gauge needs to be obtained from the Pan-Canadian lake-river routing product. The `SubId` can be found by check the shpfile attribute table. 
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/Ouranosinc/raven/wiki/figures/routing/routing_find_subid.png" width="90%" height="90%" />
+    </p>
+    <font size="1">
+    </font>
+</figure>
+
+### 3. Identification of upstream sub-basin IDs
+
+The `SubId` will be used as input for a python script (includes some ArcGIS functions but not used here since no delineation required) to obtain all catchments that drain to this `SubId`.  If the specific gauge is not included in the routing product or the location of this gauge in the routing product is not correct, a lake-river routing network toolbox can be used to delineate catchments (requires ArcGIS).  
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/Ouranosinc/raven/wiki/figures/routing/salmon_river_subbasins.png" width="90%" height="90%" />
+    </p>
+    <font size="1">
+    </font>
+</figure>
+
+### 4. Generation of RAVEN files
+
+Attributes (in Table 1) of extracted catchments will be used to generate Raven input files. A python script (no ArcGIS function) is provided for this purpose. The generated raven inputs files include: 
+- `modelchannel.rvp`: the channel profiles for each catchment. Channels were assumed have a trapezoidal shape with a side slope equal to 0.5.
+- `test.rvh`: the rvh file for Raven. 
+- `Testlake.rvh`: the lake input files for Raven
+
+The example derived outputs using HydroSHEDS level 12 and all lakes larger than 1 km<sup>2</sup> of the Salmon River are <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/Routing_product_Level12-Lake1.zip" download="Routing_product_Level12-Lake1.zip">here</a>.
+
