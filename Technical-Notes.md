@@ -425,7 +425,7 @@ The `SubId` of the desired WSC gauge needs to be obtained from the Pan-Canadian 
 
 ### 3. Identification of upstream sub-basin IDs
 
-The `SubId` will be used as input for a python script (includes some ArcGIS functions but not used here since no delineation required) to obtain all catchments that drain to this `SubId`.  If the specific gauge is not included in the routing product or the location of this gauge in the routing product is not correct, a lake-river routing network toolbox can be used to delineate catchments (requires ArcGIS).  
+The `SubId` will be used as input for a python script (does not include any ArcGIS functions anymore) to obtain all catchments that drain to this `SubId`.  If the specific gauge is not included in the routing product or the location of this gauge in the routing product is not correct, a lake-river routing network toolbox can be used to delineate catchments (does not require ArcGIS anymore).  
 
 <figure>
     <p align="center">
