@@ -28,6 +28,8 @@ OSTRICH        | HMETS            | Salmon River | 0.6350            | [Link](ht
 MATLAB         | HBV-EC           | Salmon River | n/a                | n/a         | n/a
 RAVEN          | HBV-EC           | Salmon River | 0.5917             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-environment-canadas-version-of-hbv)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hbv-salmon.zip" download="raven-hbv-salmon.zip">Download</a>
 OSTRICH        | HBV-EC           | Salmon River | 0.6035             | [Link](https://github.com/Ouranosinc/raven/wiki/Technical-Notes#example-setups-for-environment-canadas-version-of-hbv)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-hbv-salmon.zip" download="ostrich-hbv-salmon.zip">Download</a>
+RAVEN          | BLENDED          | Salmon River | -0.913785     | [Link](https://doi.org/10.5194/hess-24-5835-2020)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-blended-salmon.zip" download="raven-blended-salmon.zip">Download</a>
+OSTRICH        | BLENDED          | Salmon River | -1.51237      | [Link](https://doi.org/10.5194/hess-24-5835-2020)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-blended-salmon.zip" download="ostrich-blended-salmon.zip">Download</a>
 
 ## Example setups for GR4J with Cema Neige
 
