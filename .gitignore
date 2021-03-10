@@ -3,5 +3,6 @@
 raven-template-setups/*/*.*
 raven-template-setups/*/*/*.*
 raven-template-setups/*/*/*/*.*
+raven-template-setups/*/OstrichGCC
 
 raven-template-setups/*/README
