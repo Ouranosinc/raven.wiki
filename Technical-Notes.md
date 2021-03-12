@@ -31,6 +31,9 @@ OSTRICH        | HBV-EC           | Salmon River | 0.6035             | [Link](h
 MATLAB         | BLENDED          | Salmon River | n/a                | n/a         | n/a
 RAVEN          | BLENDED          | Salmon River | 0.6803     | [Link](https://doi.org/10.5194/hess-24-5835-2020)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-blended-salmon.zip" download="raven-blended-salmon.zip">Download</a>
 OSTRICH        | BLENDED          | Salmon River | 0.7050      | [Link](https://doi.org/10.5194/hess-24-5835-2020)     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-blended-salmon.zip" download="ostrich-blended-salmon.zip">Download</a>
+MATLAB         | SAC-SMA          | Salmon River | n/a                | n/a         | n/a
+RAVEN          | SAC-SMA          | Salmon River | -0.0382     | n/a     | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-sacsma-salmon.zip" download="raven-sacsma-salmon.zip">Download</a>
+OSTRICH        | SAC-SMA          | Salmon River | 0.5320      | n/a    | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-sacsma-salmon.zip" download="ostrich-sacsma-salmon.zip">Download</a>
 
 ## Example setups for GR4J with Cema Neige
 
