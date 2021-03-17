@@ -37,6 +37,9 @@ OSTRICH        | SAC-SMA          | Salmon River | 0.5320      | n/a    | <a hre
 MATLAB         | HYPR          | Salmon River | n/a        | n/a    | n/a
 RAVEN          | HYPR          | Salmon River | 0.6852     | n/a    | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-hypr-salmon.zip" download="raven-hypr-salmon.zip">Download</a>
 OSTRICH        | HYPR          | Salmon River | 0.0551     | n/a    | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-hypr-salmon.zip" download="ostrich-hypr-salmon.zip">Download</a>
+MATLAB         | CANADIANSHIELD | Salmon River | n/a        | n/a    | n/a
+RAVEN          | CANADIANSHIELD | Salmon River | 0.3960     | n/a    | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/raven-canadianshield-salmon.zip" download="raven-canadianshield-salmon.zip">Download</a>
+OSTRICH        | CANADIANSHIELD | Salmon River | 0.5606     | n/a    | <a href="https://github.com/Ouranosinc/raven/wiki/raven-template-setups/ostrich-canadianshield-salmon.zip" download="ostrich-canadianshield-salmon.zip">Download</a>
 
 ## Example setups for GR4J with Cema Neige
 
